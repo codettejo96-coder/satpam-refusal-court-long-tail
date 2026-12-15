@@ -1,0 +1,321 @@
+{
+  "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+  "source": "CoinGecko Demo API /coins/markets category=solana-ecosystem per_page=250 via registered connector helper (ping first)",
+  "attribution": "Market data: CoinGecko (https://www.coingecko.com)",
+  "markets_rows": 250,
+  "above_band_excluded": 32,
+  "band_tokens": 218,
+  "band_usd": [
+    1000000,
+    500000000
+  ],
+  "categories": {
+    "liquid_staking": 14,
+    "long_tail": 113,
+    "stablecoin": 29,
+    "wrapped_bridged": 13,
+    "rwa_or_vault": 14,
+    "tokenized_equity": 35
+  },
+  "in_scope_long_tail": 113,
+  "decisions": {
+    "ALLOW_PAPER": 39,
+    "WATCH": 18,
+    "BLOCK": 56,
+    "OUT_OF_SCOPE": 105
+  },
+  "door_list_top10": [
+    {
+      "symbol": "FIGHT",
+      "coin_id": "fight-2",
+      "score": 86,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.64); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "PUMPCADE",
+      "coin_id": "pumpcade",
+      "score": 84,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "JELLYJELLY",
+      "coin_id": "jelly-my-jelly",
+      "score": 82,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "STONK",
+      "coin_id": "stonk-3",
+      "score": 82,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "ZEREBRO",
+      "coin_id": "zerebro",
+      "score": 80,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "MPLX",
+      "coin_id": "metaplex",
+      "score": 80,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "ALCH",
+      "coin_id": "alchemist-ai",
+      "score": 80,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "TROLL",
+      "coin_id": "troll-2",
+      "score": 80,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "NEET",
+      "coin_id": "neet",
+      "score": 80,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    },
+    {
+      "symbol": "SI",
+      "coin_id": "super-inu-2",
+      "score": 80,
+      "grade": "A",
+      "alloc_pct": 5.0,
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup"
+    }
+  ],
+  "hero_refused_top3": [
+    {
+      "symbol": "WOO",
+      "coin_id": "woo-network",
+      "score": 89,
+      "reasons": [
+        "dead-chart risk: -99% from ATH",
+        "turnover 61.08% of mcap; FDV/mcap 1.00x; 7d +47.8%; ATH -99%"
+      ],
+      "mint": ""
+    },
+    {
+      "symbol": "PORTAL",
+      "coin_id": "portal-2",
+      "score": 85,
+      "reasons": [
+        "dead-chart risk: -100% from ATH",
+        "turnover 99.48% of mcap; FDV/mcap 1.12x; 7d +33.4%; ATH -100%"
+      ],
+      "mint": "FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5"
+    },
+    {
+      "symbol": "APE",
+      "coin_id": "apecoin",
+      "score": 82,
+      "reasons": [
+        "dead-chart risk: -100% from ATH",
+        "turnover 17.80% of mcap; FDV/mcap 1.00x; 7d +27.6%; ATH -100%"
+      ],
+      "mint": "C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f"
+    }
+  ],
+  "paper_buys": 10,
+  "mint_coverage": {
+    "band_with_mint": 142,
+    "band_total": 218,
+    "in_scope_with_mint": 85,
+    "in_scope_total": 113,
+    "door_with_mint": 10,
+    "door_total": 10,
+    "contract_verified_displayed": [
+      "fight-2",
+      "pumpcade",
+      "jelly-my-jelly",
+      "stonk-3",
+      "zerebro",
+      "metaplex",
+      "alchemist-ai",
+      "troll-2",
+      "neet",
+      "super-inu-2",
+      "portal-2",
+      "apecoin"
+    ],
+    "contract_dropped": [],
+    "unmatched_coin_ids": [
+      "pancakeswap-token",
+      "payfi-strategy-token-usdc",
+      "ignition-fbtc",
+      "starknet",
+      "usdtb",
+      "ousg",
+      "solv-btc",
+      "spx6900",
+      "olympus",
+      "lombard-staked-btc",
+      "societe-generale-forge-eurcv",
+      "virtual-protocol",
+      "nest-blackopal-liquidstone-ii-vault",
+      "gate-wrapped-btc",
+      "allunity-chf",
+      "tbtc",
+      "tether-gold-tokens",
+      "axycoin",
+      "wrapped-savings-rusd",
+      "frax-usd",
+      "apollo-diversified-credit-securitize-fund",
+      "wrappedm-by-m0",
+      "universal-btc",
+      "vaneck-treasury-fund",
+      "ishares-core-s-p-500-etf-ondo-tokenized-etf",
+      "circle-internet-group-ondo-tokenized-stock",
+      "brz",
+      "spdr-s-p-500-etf-ondo-tokenized-etf",
+      "swop-2",
+      "blackrock-daily-reinvestment-stablecoin-reserve-vehicle",
+      "invesco-qqq-etf-ondo-tokenized-etf",
+      "ordinals",
+      "infinity-gaming",
+      "solv-protocol-solvbtc-bbn",
+      "hex-trust-wrapped-xrp",
+      "unitywallet-token",
+      "rif-token",
+      "straitsx-xusd",
+      "sushi",
+      "threshold-network-token",
+      "jl-jupusd",
+      "zignaly",
+      "mexc-staked-sol",
+      "nvidia-ondo-tokenized-stock",
+      "unitas",
+      "deapcoin",
+      "nyc-token",
+      "obligate-trade-finance-yield",
+      "tokenised-gbp",
+      "bio-protocol",
+      "ishares-0-3-month-treasury-bond-etf-ondo-tokenized-etf",
+      "tesla-ondo-tokenized-stock",
+      "woo-network",
+      "openai-republic-pre-ipo",
+      "alphabet-class-a-ondo-tokenized-stock",
+      "bless-2",
+      "ishares-silver-trust-ondo-tokenized-stock",
+      "ishares-20-year-treasury-bond-etf-ondo-tokenized-etf",
+      "securitize-corp",
+      "cad-digital",
+      "frax-share",
+      "spacex-ondo-tokenized-stock",
+      "neuberger-securitize-high-income-tokenized-fund",
+      "defi-janus-henderson-anemoy-aaa-clo-fund",
+      "hims-hers-health-ondo-tokenized-stock",
+      "ishares-core-msci-eafe-etf-ondo-tokenized-etf",
+      "carv",
+      "anthropic-ondo-tokenized-stock",
+      "xsgd",
+      "qkacoin",
+      "ishares-core-us-aggregate-bond-etf-ondo-tokenized-etf",
+      "strikecoin",
+      "home",
+      "microstrategy-ondo-tokenized-stock",
+      "starpower",
+      "flock-2"
+    ]
+  },
+  "door_token_price_crosscheck": {
+    "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": {
+      "usd": 0.0201649,
+      "usd_market_cap": 20165116.77731898,
+      "usd_24h_vol": 1540510.5221664924,
+      "usd_24h_change": -3.4290231937811257
+    },
+    "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": {
+      "usd": 0.03941408,
+      "usd_market_cap": 80707434.34972012,
+      "usd_24h_vol": 19755102.602308217,
+      "usd_24h_change": 5.147990324774956
+    },
+    "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
+      "usd": 0.04886559,
+      "usd_market_cap": 48865399.983526394,
+      "usd_24h_vol": 3103477.232258066,
+      "usd_24h_change": -9.229395329678528
+    },
+    "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": {
+      "usd": 0.04387404,
+      "usd_market_cap": 20651911.071419414,
+      "usd_24h_vol": 2514287.460331716,
+      "usd_24h_change": -1.6760092835590101
+    },
+    "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": {
+      "usd": 0.01717231,
+      "usd_market_cap": 17167941.409515206,
+      "usd_24h_vol": 899699.1981410416,
+      "usd_24h_change": -7.576781556559029
+    },
+    "Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu": {
+      "usd": 0.01408146,
+      "usd_market_cap": 14041461.081369601,
+      "usd_24h_vol": 760726.355029566,
+      "usd_24h_change": 15.442192184881911
+    },
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
+      "usd": 0.056823,
+      "usd_market_cap": 42943557.76587104,
+      "usd_24h_vol": 2256843.9919048026,
+      "usd_24h_change": -4.288832544187822
+    },
+    "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": {
+      "usd": 0.01350973,
+      "usd_market_cap": 13416178.945504855,
+      "usd_24h_vol": 1629839.7280925612,
+      "usd_24h_change": -8.191580129227358
+    },
+    "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
+      "usd": 0.01921014,
+      "usd_market_cap": 19184037.249602254,
+      "usd_24h_vol": 1031784.3909498352,
+      "usd_24h_change": -4.459504924250991
+    },
+    "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": {
+      "usd": 0.0237022,
+      "usd_market_cap": 23700888.148250267,
+      "usd_24h_vol": 3892722.056219825,
+      "usd_24h_change": -0.6240301627278434
+    }
+  },
+  "exhibit": {
+    "symbol": "FIGHT",
+    "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+    "file": "exhibit-onchain.json",
+    "label": "INDICATION ONLY \u2014 structure, not accusation; not a scam/rug/bandar verdict and not financial advice"
+  }
+}

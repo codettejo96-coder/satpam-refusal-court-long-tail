@@ -1,0 +1,1662 @@
+{
+  "generated_at": "2026-12-14T20:02:01.637768+00:00",
+  "source": "Jupiter verified token list match; displayed mints cross-checked via CoinGecko contract lookup (see verified_via)",
+  "mints": {
+    "binance-staked-sol": {
+      "mint": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Binance Staked SOL",
+        "symbol": "BNSOL",
+        "mcap_usd": 493885908.5795837,
+        "liquidity_usd": 493885908.5795837,
+        "holder_count": 14652,
+        "mint_authority": "75NPzpxoh8sXGuSENFMREidq6FMzEx4g2AfcBEB6qjCV"
+      }
+    },
+    "injective-protocol": {
+      "mint": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.61)",
+      "jupiter": {
+        "name": "Injective",
+        "symbol": "INJ",
+        "mcap_usd": 1158043.5515745122,
+        "liquidity_usd": 152253.30086707714,
+        "holder_count": 7019,
+        "mint_authority": "5uVJjzgHV5a3o7cn9ynR2wXDA9i3dXwiBxBMRG5wYYKn"
+      }
+    },
+    "susdai": {
+      "mint": "sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.36)",
+      "jupiter": {
+        "name": "Staked USDai",
+        "symbol": "sUSDai",
+        "mcap_usd": 179873762.4670473,
+        "liquidity_usd": 8330719.70515779,
+        "holder_count": 384,
+        "mint_authority": "EFHsswyND6b1D6SDyp4xxQqUBWh7tZKQUr9ZNxudoRYe"
+      }
+    },
+    "pyth-network": {
+      "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Pyth Network",
+        "symbol": "PYTH",
+        "mcap_usd": 324709342.7593837,
+        "liquidity_usd": 311625.2198918083,
+        "holder_count": 299420,
+        "mint_authority": null
+      }
+    },
+    "drift-staked-sol": {
+      "mint": "Dso1bDeDjCQxTrWHqUUi63oBvV7Mdm6WaobLbQ7gnPQ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.48)",
+      "jupiter": {
+        "name": "Drift Staked SOL",
+        "symbol": "dSOL",
+        "mcap_usd": 97500179.53391226,
+        "liquidity_usd": 97500179.53391226,
+        "holder_count": 4248,
+        "mint_authority": "6727ZvQ2YEz8jky1Z9fqDFG5mYuAvC9G34o2MxwzmrUK"
+      }
+    },
+    "raydium": {
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Raydium",
+        "symbol": "RAY",
+        "mcap_usd": 291686588.3976385,
+        "liquidity_usd": 10918757.163239362,
+        "holder_count": 266918,
+        "mint_authority": null
+      }
+    },
+    "hastra-prime": {
+      "mint": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.41)",
+      "jupiter": {
+        "name": "",
+        "symbol": "PRIME",
+        "mcap_usd": 109080384.40380919,
+        "liquidity_usd": 9168835.166764885,
+        "holder_count": 1734,
+        "mint_authority": "EtnHujEkqJJbgfTA2aC6vgZp8DVgwG6KdBxt9V1J31KK"
+      }
+    },
+    "jupiter-staked-sol": {
+      "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Jupiter Staked SOL",
+        "symbol": "JupSOL",
+        "mcap_usd": 272911278.4550205,
+        "liquidity_usd": 272911278.4550205,
+        "holder_count": 34184,
+        "mint_authority": "EMjuABxELpYWYEwjkKmQKBNCwdaFAy4QYAs6W9bDQDNw"
+      }
+    },
+    "apxusd": {
+      "mint": "HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.65)",
+      "jupiter": {
+        "name": "apxUSD",
+        "symbol": "apxUSD",
+        "mcap_usd": 5892134.244173828,
+        "liquidity_usd": 459545.58300192107,
+        "holder_count": 182,
+        "mint_authority": "pVrU5baovRPoQfaqHMvB1E1HdQvx6dBBFvheN8MzkRE"
+      }
+    },
+    "onyc": {
+      "mint": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "OnRe Tokenized Reinsurance",
+        "symbol": "ONyc",
+        "mcap_usd": 251817911.64887592,
+        "liquidity_usd": 1894098.0106699257,
+        "holder_count": 8866,
+        "mint_authority": "AbpE5YLpdpxj2jRczG9P341Jicf67NvZsaZYrATbMnNX"
+      }
+    },
+    "official-trump": {
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "OFFICIAL TRUMP",
+        "symbol": "TRUMP",
+        "mcap_usd": 244902289.5871596,
+        "liquidity_usd": 12048739.723407473,
+        "holder_count": 693742,
+        "mint_authority": null
+      }
+    },
+    "hastra-wrapped-ylds": {
+      "mint": "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.04)",
+      "jupiter": {
+        "name": "",
+        "symbol": "wYLDS",
+        "mcap_usd": 208372183.98433435,
+        "liquidity_usd": 729.7243208489842,
+        "holder_count": 483,
+        "mint_authority": "AJuGsS1NrHgxpHgUu7AgCvshFGL8WdRwxks9sfAVhNQM"
+      }
+    },
+    "grass": {
+      "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.13)",
+      "jupiter": {
+        "name": "Grass",
+        "symbol": "GRASS",
+        "mcap_usd": 303045610.85622185,
+        "liquidity_usd": 140520.56185352645,
+        "holder_count": 376713,
+        "mint_authority": "31rYartQwHeBMjAe2MgGpffGV57fQY3kug4BDN8tLGqQ"
+      }
+    },
+    "dfdv-staked-sol": {
+      "mint": "sctmB7GPi5L2Q5G9tUSzXvhZ4YiDMEGcRov9KfArQpx",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.24)",
+      "jupiter": {
+        "name": "DeFi Development Corp Staked SOL",
+        "symbol": "dfdvSOL",
+        "mcap_usd": 124193325.39608285,
+        "liquidity_usd": 124193325.39608285,
+        "holder_count": 337,
+        "mint_authority": "7cWNhDsHe1m36ttDkJVBgbee1hRFvPqWZT2iWaBAyYGW"
+      }
+    },
+    "pudgy-penguins": {
+      "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.08)",
+      "jupiter": {
+        "name": "Pudgy Penguins",
+        "symbol": "PENGU",
+        "mcap_usd": 236078928.27648836,
+        "liquidity_usd": 1010422.5908506302,
+        "holder_count": 561772,
+        "mint_authority": null
+      }
+    },
+    "usx": {
+      "mint": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.01)",
+      "jupiter": {
+        "name": "USX",
+        "symbol": "USX",
+        "mcap_usd": 185111760.8633135,
+        "liquidity_usd": 9770108.529367777,
+        "holder_count": 8820,
+        "mint_authority": "Ze3CQhTMi6KMU3nWZQUegA2JpeFd2eMx1Y2Gswqnto4"
+      }
+    },
+    "world-liberty-financial": {
+      "mint": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.54)",
+      "jupiter": {
+        "name": "World Liberty Financial",
+        "symbol": "WLFI",
+        "mcap_usd": 5148166.623824632,
+        "liquidity_usd": 41027.504571341255,
+        "holder_count": 31219,
+        "mint_authority": "9K2KxrYBDQSUTWqPfg2rv4U9ewVbGkbLP4DoSNVXiw6X"
+      }
+    },
+    "bonk": {
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Bonk",
+        "symbol": "Bonk",
+        "mcap_usd": 162836912.45801795,
+        "liquidity_usd": 5396052.793166326,
+        "holder_count": 1021305,
+        "mint_authority": null
+      }
+    },
+    "re-protocol-reusd": {
+      "mint": "2uxaYT1fVrp6Fg2BrxQcyKSW91hefM6dG9krpbeDiirT",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.54)",
+      "jupiter": {
+        "name": "Re Protocol reUSD",
+        "symbol": "reUSD",
+        "mcap_usd": 4581581.590017828,
+        "liquidity_usd": 384942.18868140643,
+        "holder_count": 269,
+        "mint_authority": "ALGjEEQcjtJS7aQXvDPoFTLdp74t1ub9w8rVwKbsSHB2"
+      }
+    },
+    "soon-2": {
+      "mint": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.32)",
+      "jupiter": {
+        "name": "SOON Token",
+        "symbol": "SOON",
+        "mcap_usd": 73340312.64592412,
+        "liquidity_usd": 14749.846800629719,
+        "holder_count": 18122,
+        "mint_authority": "HizhG4ReokRRjtGe16yD5J5nVbZiZ3BZG5X3HnVxCdXN"
+      }
+    },
+    "agora-dollar": {
+      "mint": "AUSD1jCcCyPLybk1YnvPWsHQSrZ46dxwoMniN4N2UEB9",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.64)",
+      "jupiter": {
+        "name": "AUSD",
+        "symbol": "AUSD",
+        "mcap_usd": 332898.81247287814,
+        "liquidity_usd": 16.62509965574521,
+        "holder_count": 2004,
+        "mint_authority": "EARe2Bbuv3y8K1tvmGfjxTTjE6cXKSkR96kM4RURLgbP"
+      }
+    },
+    "backpack": {
+      "mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Backpack",
+        "symbol": "BP",
+        "mcap_usd": 144241450.78110704,
+        "liquidity_usd": 937918.3734696502,
+        "holder_count": 31567,
+        "mint_authority": "GySFHFS5ZiN4Z5YnyPZcjjxpYcGvD7qHZYVjE9QzMHVH"
+      }
+    },
+    "geodnet": {
+      "mint": "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.40)",
+      "jupiter": {
+        "name": "Geodnet Token",
+        "symbol": "GEOD",
+        "mcap_usd": 57374137.2784977,
+        "liquidity_usd": 231459.54592011016,
+        "holder_count": 47298,
+        "mint_authority": "AJihE2yBYmC8kTDRtj2oDGcDQduSvPQekkXZ1LSAwA5F"
+      }
+    },
+    "cash-4": {
+      "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "CASH",
+        "symbol": "CASH",
+        "mcap_usd": 136494139.60379168,
+        "liquidity_usd": 3483403.607679593,
+        "holder_count": 840067,
+        "mint_authority": "HJT2TXrhbWta2ax7V86vcnmX7ZmAVzua4v2yrGwchXB7"
+      }
+    },
+    "zebec-network": {
+      "mint": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Zebec Network",
+        "symbol": "ZBCN",
+        "mcap_usd": 132323679.91415489,
+        "liquidity_usd": 74226.32081656509,
+        "holder_count": 112304,
+        "mint_authority": null
+      }
+    },
+    "nvidia-xstock": {
+      "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.18)",
+      "jupiter": {
+        "name": "NVIDIA xStock",
+        "symbol": "NVDAx",
+        "mcap_usd": 82712522.45840365,
+        "liquidity_usd": 2088008.0785194742,
+        "holder_count": 238483,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "collector-crypt": {
+      "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Collector Crypt",
+        "symbol": "CARDS",
+        "mcap_usd": 126186312.54922725,
+        "liquidity_usd": 1930653.5623320288,
+        "holder_count": 63851,
+        "mint_authority": null
+      }
+    },
+    "msol": {
+      "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Marinade staked SOL (mSOL)",
+        "symbol": "mSOL",
+        "mcap_usd": 125036166.44353339,
+        "liquidity_usd": 125036166.44353339,
+        "holder_count": 151710,
+        "mint_authority": "3JLPCS1qM2zRw3Dp6V4hZnYHd4toMNPkNesXdX9tg6KM"
+      }
+    },
+    "apyusd": {
+      "mint": "Ex8hKasfFCfj3yGuN5TyYRUjHePgVs3uYUJRT8geT7rv",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.37)",
+      "jupiter": {
+        "name": "apyUSD",
+        "symbol": "apyUSD",
+        "mcap_usd": 5203753.811361521,
+        "liquidity_usd": 0.0030514043280317087,
+        "holder_count": 155,
+        "mint_authority": "EGsmQ5wbCC64pBRi13CAVWz7kPmsJ8fm8zAcJoeKvyc2"
+      }
+    },
+    "kamino": {
+      "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Kamino",
+        "symbol": "KMNO",
+        "mcap_usd": 113445388.56892097,
+        "liquidity_usd": 1436715.264025398,
+        "holder_count": 56267,
+        "mint_authority": null
+      }
+    },
+    "dogwifcoin": {
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "dogwifhat",
+        "symbol": "$WIF",
+        "mcap_usd": 108665933.99220608,
+        "liquidity_usd": 3344315.0674775727,
+        "holder_count": 269240,
+        "mint_authority": null
+      }
+    },
+    "socean-staked-sol": {
+      "mint": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Infinity",
+        "symbol": "INF",
+        "mcap_usd": 103061680.66105846,
+        "liquidity_usd": 103061680.66105846,
+        "holder_count": 41923,
+        "mint_authority": "AYhux5gJzCoeoc1PoJ1VxwPDe22RwcvpHviLDD1oCGvW"
+      }
+    },
+    "strategy-pp-variable-xstock": {
+      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.30)",
+      "jupiter": {
+        "name": "Strategy PP Variable xStock",
+        "symbol": "STRCx",
+        "mcap_usd": 49413168.33894648,
+        "liquidity_usd": 88665.9608963864,
+        "holder_count": 4774,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "circle-xstock": {
+      "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.27)",
+      "jupiter": {
+        "name": "Circle xStock",
+        "symbol": "CRCLx",
+        "mcap_usd": 53000514.27080481,
+        "liquidity_usd": 1453526.6079146327,
+        "holder_count": 25625,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "phantom-staked-sol": {
+      "mint": "pSo1f9nQXWgXibFtKf7NWYxb5enAM4qfP6UJSiXRQfL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Phantom Staked SOL",
+        "symbol": "PSOL",
+        "mcap_usd": 96211371.29465018,
+        "liquidity_usd": 96211371.29465018,
+        "holder_count": 119232,
+        "mint_authority": "2zeXA69dFoMLFLdzCfcff35aL7Y7uBZnjKBGWtESgVfS"
+      }
+    },
+    "bc-token": {
+      "mint": "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "BCGame Coin",
+        "symbol": "BC",
+        "mcap_usd": 94136883.88532002,
+        "liquidity_usd": 1238638.6996017166,
+        "holder_count": 50977,
+        "mint_authority": null
+      }
+    },
+    "meteora": {
+      "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Meteora",
+        "symbol": "MET",
+        "mcap_usd": 90367894.73078214,
+        "liquidity_usd": 1634243.6515175102,
+        "holder_count": 43392,
+        "mint_authority": null
+      }
+    },
+    "debridge": {
+      "mint": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "deBridge",
+        "symbol": "DBR",
+        "mcap_usd": 87392981.46338876,
+        "liquidity_usd": 2496013.558709915,
+        "holder_count": 81398,
+        "mint_authority": null
+      }
+    },
+    "hastra-auto": {
+      "mint": "GNE6oDS6jHrfaV3GQVVCCp37fDnT7PiPuewMKBj2bqNm",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.06)",
+      "jupiter": {
+        "name": "Hastra AUTO",
+        "symbol": "AUTO",
+        "mcap_usd": 75309165.48006928,
+        "liquidity_usd": 176.68597098520235,
+        "holder_count": 814,
+        "mint_authority": "f8WN35KHUPFRRhTJgFn8PsHRJdus3RREewqcujkTsrA"
+      }
+    },
+    "jito-governance-token": {
+      "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "JITO",
+        "symbol": "JTO",
+        "mcap_usd": 86384731.72900306,
+        "liquidity_usd": 225858.46537618383,
+        "holder_count": 90030,
+        "mint_authority": null
+      }
+    },
+    "yzy": {
+      "mint": "DrZ26cKJDksVRWib3DVVsjo9eeXccc7hKhDJviiYEEZY",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.53)",
+      "jupiter": {
+        "name": "YZY",
+        "symbol": "YZY",
+        "mcap_usd": 290193473.16509634,
+        "liquidity_usd": 1543394.205092315,
+        "holder_count": 18009,
+        "mint_authority": null
+      }
+    },
+    "spacex-xstocks": {
+      "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "jupiter": {
+        "name": "SpaceX xStock",
+        "symbol": "SPCXx",
+        "mcap_usd": 82303905.06277578,
+        "liquidity_usd": 2510176.4924999634,
+        "holder_count": 70784,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "usd-infra": {
+      "mint": "dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "USD.infra",
+        "symbol": "USD.infra",
+        "mcap_usd": 85432578.45472977,
+        "liquidity_usd": 22267.629893816327,
+        "holder_count": 468,
+        "mint_authority": "Am4facCvkQkHjwSArPX8Jqxs1ss14XMoC8JkTV3BDG95"
+      }
+    },
+    "zama": {
+      "mint": "4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.11)",
+      "jupiter": {
+        "name": "Zama",
+        "symbol": "ZAMA",
+        "mcap_usd": 651513.5276608595,
+        "liquidity_usd": 16016.756885687082,
+        "holder_count": 2343,
+        "mint_authority": "H9UdnuUqDJ5RV2GguybxsQb7CBQN7kQGBpKxk2dzQzx3"
+      }
+    },
+    "sp500-xstock": {
+      "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.08)",
+      "jupiter": {
+        "name": "SP500 xStock",
+        "symbol": "SPYx",
+        "mcap_usd": 67332983.46581554,
+        "liquidity_usd": 2372159.7981839497,
+        "holder_count": 86781,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "fight-2": {
+      "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.64); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "Fight",
+        "symbol": "FIGHT",
+        "mcap_usd": 349797110.05801994,
+        "liquidity_usd": 124984.83456035251,
+        "holder_count": 5303,
+        "mint_authority": "8TRG47KgD9KgZaHyKH5CKZRCAhfUAzbqivXV8SZWWhYk"
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "instadapp": {
+      "mint": "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.29)",
+      "jupiter": {
+        "name": "FLUID",
+        "symbol": "FLUID",
+        "mcap_usd": 409463.4723037186,
+        "liquidity_usd": 100505.58425846668,
+        "holder_count": 464,
+        "mint_authority": "Hhg2VPSCkvhQd4pWki2kF2XuM5dV5y3uoPGrU2j6ruAG"
+      }
+    },
+    "microstrategy-xstock": {
+      "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.15)",
+      "jupiter": {
+        "name": "MicroStrategy xStock",
+        "symbol": "MSTRx",
+        "mcap_usd": 55727003.10726759,
+        "liquidity_usd": 606622.578062842,
+        "holder_count": 16723,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "nasdaq-xstock": {
+      "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.16)",
+      "jupiter": {
+        "name": "Nasdaq xStock",
+        "symbol": "QQQx",
+        "mcap_usd": 53862697.73101348,
+        "liquidity_usd": 1282338.731528282,
+        "holder_count": 45307,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "useless-3": {
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "USELESS COIN",
+        "symbol": "USELESS",
+        "mcap_usd": 78244261.8923821,
+        "liquidity_usd": 1481191.6153380906,
+        "holder_count": 71418,
+        "mint_authority": null
+      }
+    },
+    "the-vault-staked-sol": {
+      "mint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "The Vault",
+        "symbol": "vSOL",
+        "mcap_usd": 73736605.20444405,
+        "liquidity_usd": 73736605.20444405,
+        "holder_count": 5643,
+        "mint_authority": "GdNXJobf8fbTR5JSE7adxa6niaygjx4EEbnnRaDCHMMW"
+      }
+    },
+    "jpool": {
+      "mint": "7Q2afV64in6N6SeZsAAB81TJzwDoD6zpqmHkzi9Dcavn",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "JPOOL Solana Token",
+        "symbol": "JSOL",
+        "mcap_usd": 73139203.04673524,
+        "liquidity_usd": 73139203.04673524,
+        "holder_count": 3757,
+        "mint_authority": "HbJTxftxnXgpePCshA8FubsRj9MW4kfPscfuUfn44fnt"
+      }
+    },
+    "omnibridge-bridged-zcash-solana": {
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Zcash",
+        "symbol": "ZEC",
+        "mcap_usd": 72015683.21875203,
+        "liquidity_usd": 2687325.3008162244,
+        "holder_count": 154704,
+        "mint_authority": "FvULawNPGBbuwYus74ECaQoV1oH9Tk6XPN7VPN51NYds"
+      }
+    },
+    "chiliz": {
+      "mint": "6eftxVbSAunVEoxUWdGhPdxg5UdsJ8Wkwy5w5YFuxouw",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.61)",
+      "jupiter": {
+        "name": "Chiliz",
+        "symbol": "CHZ",
+        "mcap_usd": 173385.87252846744,
+        "liquidity_usd": 132.11243708226732,
+        "holder_count": 518,
+        "mint_authority": "ER5dRbG8FAW7kPTbDCd15XZ2YTR24HvqaGkiDUr1tJZu"
+      }
+    },
+    "doublezero": {
+      "mint": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "DoubleZero",
+        "symbol": "2Z",
+        "mcap_usd": 69643150.57511576,
+        "liquidity_usd": 618032.8248480256,
+        "holder_count": 9783,
+        "mint_authority": "J1oN2xq9VWKWspfwmKvycszmKf8sTG32RYtBVGo2b6F2"
+      }
+    },
+    "matrixdock-gold": {
+      "mint": "5aLhp9VnUEKcsdtkfsf2DUgpJfomx7GmYVny24dHUZoB",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.04)",
+      "jupiter": {
+        "name": "Matrixdock Gold",
+        "symbol": "XAUM",
+        "mcap_usd": 5807381.148008161,
+        "liquidity_usd": 44186.7577185524,
+        "holder_count": 318,
+        "mint_authority": "5aLhp9VnUEKcsdtkfsf2DUgpJfomx7GmYVny24dHUZoB"
+      }
+    },
+    "alphabet-xstock": {
+      "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.16)",
+      "jupiter": {
+        "name": "Alphabet xStock",
+        "symbol": "GOOGLx",
+        "mcap_usd": 43178602.44135902,
+        "liquidity_usd": 392860.81601891667,
+        "holder_count": 66636,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "seeker": {
+      "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Seeker",
+        "symbol": "SKR",
+        "mcap_usd": 62227660.51931896,
+        "liquidity_usd": 446835.4220648287,
+        "holder_count": 46268,
+        "mint_authority": "FMNn5sorEBbEoGQGrh7y3xSbYGt116F12FpL2VTsohiw"
+      }
+    },
+    "tesla-xstock": {
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.15)",
+      "jupiter": {
+        "name": "Tesla xStock",
+        "symbol": "TSLAx",
+        "mcap_usd": 84076645.6164815,
+        "liquidity_usd": 1429921.4928056274,
+        "holder_count": 71682,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "orca": {
+      "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Orca",
+        "symbol": "ORCA",
+        "mcap_usd": 58221008.219870836,
+        "liquidity_usd": 194447.91704032884,
+        "holder_count": 92816,
+        "mint_authority": "GwH3Hiv5mACLX3ufTw1pFsrhSPon5tdw252DBs4Rx4PV"
+      }
+    },
+    "dog-go-to-the-moon-rune": {
+      "mint": "dog1viwbb2vWDpER5FrJ4YFG6gq6XuyFohUe9TXN65u",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "DOG (Bitcoin)",
+        "symbol": "DOG",
+        "mcap_usd": 57956719.70045127,
+        "liquidity_usd": 15094.786032025702,
+        "holder_count": 12787,
+        "mint_authority": null
+      }
+    },
+    "fartcoin": {
+      "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Fartcoin",
+        "symbol": "Fartcoin",
+        "mcap_usd": 56696791.4131147,
+        "liquidity_usd": 3681144.757184752,
+        "holder_count": 193011,
+        "mint_authority": null
+      }
+    },
+    "gala": {
+      "mint": "eEUiUs4JWYZrp72djAGF1A8PhpR6rHphGeGN7GbVLp6",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.79)",
+      "jupiter": {
+        "name": "GALA",
+        "symbol": "GALA",
+        "mcap_usd": 91413.85588445459,
+        "liquidity_usd": 8568.228375261084,
+        "holder_count": 680,
+        "mint_authority": "BSTKCN364EMFy2DiP84Fzv2wiR2GJAnEWpG16eczMD82"
+      }
+    },
+    "bybit-staked-sol": {
+      "mint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "BybitSOL",
+        "symbol": "bbSOL",
+        "mcap_usd": 55089486.83330281,
+        "liquidity_usd": 55089486.83330281,
+        "holder_count": 11527,
+        "mint_authority": "3pFTQjRVwcJHSpUNH5n1hx6Jwx7V3EzJDDHaKuwExyGJ"
+      }
+    },
+    "wormhole-bridged-hype": {
+      "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.11)",
+      "jupiter": {
+        "name": "HYPE",
+        "symbol": "HYPE",
+        "mcap_usd": 41675003.846102774,
+        "liquidity_usd": 4922688.7332420945,
+        "holder_count": 87553,
+        "mint_authority": "3X46pk5u5gLfppNRyPF5PcKyuHYrA2pHnyJK5HRLPzfi"
+      }
+    },
+    "usdu": {
+      "mint": "9ckR7pPPvyPadACDTzLwK2ZAEeUJ3qGSnzPs8bVaHrSy",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.89)",
+      "jupiter": {
+        "name": "USDu",
+        "symbol": "USDu",
+        "mcap_usd": 6722799.094271707,
+        "liquidity_usd": 856313.583050678,
+        "holder_count": 784,
+        "mint_authority": "9ckR7pPPvyPadACDTzLwK2ZAEeUJ3qGSnzPs8bVaHrSy"
+      }
+    },
+    "comedian": {
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "jupiter": {
+        "name": "Comedian",
+        "symbol": "Ban",
+        "mcap_usd": 49263252.28968516,
+        "liquidity_usd": 946000.6301761342,
+        "holder_count": 28876,
+        "mint_authority": null
+      }
+    },
+    "peaq-2": {
+      "mint": "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.82)",
+      "jupiter": {
+        "name": "peaq",
+        "symbol": "PEAQ",
+        "mcap_usd": 770506.5432067591,
+        "liquidity_usd": 56531.29923000528,
+        "holder_count": 1941,
+        "mint_authority": "Hd6dAx5G2SJ1cxyXJvvaXdfCgn9mYLfvAcPYk9xXy2Gt"
+      }
+    },
+    "blazestake-staked-sol": {
+      "mint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "BlazeStake Staked SOL (bSOL)",
+        "symbol": "bSOL",
+        "mcap_usd": 49941379.826916374,
+        "liquidity_usd": 49941379.826916374,
+        "holder_count": 61386,
+        "mint_authority": "6WecYymEARvjG5ZyqkrVQ6YkhPfujNzWpSPwNKXHCbV2"
+      }
+    },
+    "wrapped-ethereum-sollet": {
+      "mint": "2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Wrapped Ethereum (Sollet)",
+        "symbol": "soETH",
+        "mcap_usd": 49784799.67863514,
+        "liquidity_usd": 8246.129188186074,
+        "holder_count": 18518,
+        "mint_authority": "6krMGWgeqD4CySfMr94WcfcVbf2TrMzfshAk5DcZ7mbu"
+      }
+    },
+    "jelly-my-jelly": {
+      "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "jelly-my-jelly",
+        "symbol": "jellyjelly",
+        "mcap_usd": 48719411.08565593,
+        "liquidity_usd": 1799317.3230211406,
+        "holder_count": 33743,
+        "mint_authority": null
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "apecoin": {
+      "mint": "C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.61); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "ApeCoin",
+        "symbol": "APE",
+        "mcap_usd": 117192.20680585486,
+        "liquidity_usd": 98505.65762820916,
+        "holder_count": 9921,
+        "mint_authority": "Gy6X83nN8ENZhfzZ6yjRoYwDSk4QMg3x5dNv8b2RhvdG"
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "wormhole": {
+      "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Wormhole Token",
+        "symbol": "W",
+        "mcap_usd": 47864906.24517192,
+        "liquidity_usd": 123097.92152151174,
+        "holder_count": 100461,
+        "mint_authority": null
+      }
+    },
+    "meta-2-2": {
+      "mint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "MetaDAO",
+        "symbol": "META",
+        "mcap_usd": 44319589.11573347,
+        "liquidity_usd": 857536.951737131,
+        "holder_count": 6805,
+        "mint_authority": "BfzJzFUeE54zv6Q2QdAZR4yx7UXuYRsfkeeirrRcxDvk"
+      }
+    },
+    "melania-meme": {
+      "mint": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Melania Meme",
+        "symbol": "MELANIA",
+        "mcap_usd": 42910728.872753516,
+        "liquidity_usd": 1978406.6732514661,
+        "holder_count": 219664,
+        "mint_authority": null
+      }
+    },
+    "stonk-3": {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "STONK",
+        "symbol": "STONK",
+        "mcap_usd": 43009384.62356933,
+        "liquidity_usd": 1840218.7980571124,
+        "holder_count": 118024,
+        "mint_authority": null
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "zetachain": {
+      "mint": "BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.07)",
+      "jupiter": {
+        "name": "ZetaChain",
+        "symbol": "ZETA",
+        "mcap_usd": 35966126.470553204,
+        "liquidity_usd": 159523.2008680766,
+        "holder_count": 1957,
+        "mint_authority": null
+      }
+    },
+    "ore": {
+      "mint": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "ORE",
+        "symbol": "ORE",
+        "mcap_usd": 41073038.78264647,
+        "liquidity_usd": 1125485.6701122914,
+        "holder_count": 34970,
+        "mint_authority": "BiN8KJqtGanTmHzgTyJA3ALwLaqygt5KzRydH7gX5rf4"
+      }
+    },
+    "strategy-stretch-preferred-ondo-tokenized": {
+      "mint": "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 3.06)",
+      "jupiter": {
+        "name": "Strategy Stretch Preferred (Ondo Tokenized)",
+        "symbol": "STRCon",
+        "mcap_usd": 34500.79665591672,
+        "liquidity_usd": null,
+        "holder_count": 89,
+        "mint_authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD"
+      }
+    },
+    "gate-staked-sol": {
+      "mint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Gate Wrapped SOL",
+        "symbol": "gtSOL",
+        "mcap_usd": 38413223.965642184,
+        "liquidity_usd": 38413223.965642184,
+        "holder_count": 170,
+        "mint_authority": "9BadxcrgcZ1in6CfVMsU6PHU45rzLrEjcd4FQMjXNbM5"
+      }
+    },
+    "jupusd": {
+      "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Jupiter USD",
+        "symbol": "JupUSD",
+        "mcap_usd": 37079229.75060846,
+        "liquidity_usd": 16536547.230646696,
+        "holder_count": 14655,
+        "mint_authority": "CkzLnD9r4d4ZZofsgNVo2VNunxDmte5YJ4vfAgMfBZNA"
+      }
+    },
+    "chip-2": {
+      "mint": "chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.14)",
+      "jupiter": {
+        "name": "USD.AI",
+        "symbol": "CHIP",
+        "mcap_usd": 268177.3615323523,
+        "liquidity_usd": 54375.88695917928,
+        "holder_count": 1427,
+        "mint_authority": "8TqFPwpcwoo8QwvdtqrWw5jsKW17C7DKfUbnRYGUoYpF"
+      }
+    },
+    "helium": {
+      "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Helium Network Token",
+        "symbol": "HNT",
+        "mcap_usd": 36405285.65955152,
+        "liquidity_usd": 141636.13793007002,
+        "holder_count": 537047,
+        "mint_authority": "3QqEkX1juz4bW8mCQBMJLWjEpHqYawvbEUvpc6iwYom3"
+      }
+    },
+    "ondo-high-growth-powered-by-blackrock": {
+      "mint": "qr13tSwtPWKTgYQqf6XM8YoT5LrbFgacpVUupfEondo",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 5.02)",
+      "jupiter": {
+        "name": "Ondo High Growth Powered by BlackRock",
+        "symbol": "BLKGRWon",
+        "mcap_usd": 344.4506059429339,
+        "liquidity_usd": null,
+        "holder_count": 4,
+        "mint_authority": "APvFN35cdJDJjVAHQGWi8ujanTBBzpqK433wr7hz8BER"
+      }
+    },
+    "okx-wrapped-btc": {
+      "mint": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.47)",
+      "jupiter": {
+        "name": "OKX Wrapped BTC",
+        "symbol": "xBTC",
+        "mcap_usd": 12176812.94859844,
+        "liquidity_usd": 131960.59009506958,
+        "holder_count": 4340,
+        "mint_authority": "71eVue8md5T6YFpyyTe83cn7PtCLHzQhnKcqypb3wBfs"
+      }
+    },
+    "cortex-2": {
+      "mint": "XsM1FstDXh1pA4uNXzvJdAop9SRJnnRdWt2o8A2mLpN",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.55)",
+      "jupiter": {
+        "name": "Citigroup xStock",
+        "symbol": "Cx",
+        "mcap_usd": 9724764.49313153,
+        "liquidity_usd": null,
+        "holder_count": 8,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "mango-markets": {
+      "mint": "MangoCzJ36AjZyKwVj3VnYU4GTonjfVEnJmvvWaxLac",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "jupiter": {
+        "name": "Mango",
+        "symbol": "MNGO",
+        "mcap_usd": 30570369.71774415,
+        "liquidity_usd": 21574.43697948171,
+        "holder_count": 13525,
+        "mint_authority": null
+      }
+    },
+    "io": {
+      "mint": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "IO",
+        "symbol": "IO",
+        "mcap_usd": 32197973.42713922,
+        "liquidity_usd": 15697.167671902982,
+        "holder_count": 86908,
+        "mint_authority": null
+      }
+    },
+    "arcium": {
+      "mint": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Arcium",
+        "symbol": "ARX",
+        "mcap_usd": 31373380.03728888,
+        "liquidity_usd": 330184.8832014038,
+        "holder_count": 3998,
+        "mint_authority": null
+      }
+    },
+    "helius-staked-sol": {
+      "mint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Helius Staked SOL",
+        "symbol": "hSOL",
+        "mcap_usd": 30016918.25923111,
+        "liquidity_usd": 30016918.25923111,
+        "holder_count": 25020,
+        "mint_authority": "2rMuGTyXCqCHZBSu6NZR9Aq8MhZX9gLkCHoQsPhSj2YF"
+      }
+    },
+    "gohome": {
+      "mint": "2Wu1g2ft7qZHfTpfzP3wLdfPeV1is4EwQ3CXBfRYAciD",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.28)",
+      "jupiter": {
+        "name": "GOHOME",
+        "symbol": "GOHOME",
+        "mcap_usd": 558417025.3043354,
+        "liquidity_usd": 242737.0102356158,
+        "holder_count": 27166,
+        "mint_authority": null
+      }
+    },
+    "anthropic-xstock": {
+      "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.84)",
+      "jupiter": {
+        "name": "Anthropic xStock",
+        "symbol": "ANTx",
+        "mcap_usd": 1961928504.3177018,
+        "liquidity_usd": 106286.6911549396,
+        "holder_count": 2299,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "nosana": {
+      "mint": "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Nosana",
+        "symbol": "NOS",
+        "mcap_usd": 28289841.413921546,
+        "liquidity_usd": 341647.21525105054,
+        "holder_count": 50103,
+        "mint_authority": null
+      }
+    },
+    "book-of-meme": {
+      "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "BOOK OF MEME",
+        "symbol": "BOME",
+        "mcap_usd": 27724977.175940387,
+        "liquidity_usd": 7969548.733803602,
+        "holder_count": 93508,
+        "mint_authority": null
+      }
+    },
+    "jupiter-lend-usdgo": {
+      "mint": "7bMB32TVrWYSmH95uSPvhBEZBdq3MTPqmVqxkDdyxHPu",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "jupiter lend USDGO",
+        "symbol": "jlUSDGO",
+        "mcap_usd": 27972083.371641777,
+        "liquidity_usd": 27972083.371641777,
+        "holder_count": 671,
+        "mint_authority": "5nmGjA4s7ATzpBQXC5RNceRpaJ7pYw2wKsNBWyuSAZV6"
+      }
+    },
+    "ai-rig-complex": {
+      "mint": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "AI Rig Complex",
+        "symbol": "arc",
+        "mcap_usd": 25838403.056091715,
+        "liquidity_usd": 11275333.979947759,
+        "holder_count": 47236,
+        "mint_authority": null
+      }
+    },
+    "micron-technology-ondo-tokenized-stock": {
+      "mint": "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.58)",
+      "jupiter": {
+        "name": "Micron Technology (Ondo Tokenized)",
+        "symbol": "MUon",
+        "mcap_usd": 6512124.482746396,
+        "liquidity_usd": 913.5383219706719,
+        "holder_count": 728,
+        "mint_authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD"
+      }
+    },
+    "sanctum-2": {
+      "mint": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.03)",
+      "jupiter": {
+        "name": "Sanctum",
+        "symbol": "SANC",
+        "mcap_usd": 22848421.41941241,
+        "liquidity_usd": 625970.0588943965,
+        "holder_count": 77743,
+        "mint_authority": null
+      }
+    },
+    "ondo-ai-leaders-portfolio": {
+      "mint": "CPcYDPoNoD42Yqvv2kKfB93RqL73vxnXEoRRgqqondo",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 6.11)",
+      "jupiter": {
+        "name": "Ondo AI Leaders Portfolio",
+        "symbol": "BRAINon",
+        "mcap_usd": 18.992848975286883,
+        "liquidity_usd": null,
+        "holder_count": 5,
+        "mint_authority": "APvFN35cdJDJjVAHQGWi8ujanTBBzpqK433wr7hz8BER"
+      }
+    },
+    "moo-deng": {
+      "mint": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Moo Deng",
+        "symbol": "MOODENG",
+        "mcap_usd": 23735683.83208745,
+        "liquidity_usd": 777474.4042498334,
+        "holder_count": 94111,
+        "mint_authority": null
+      }
+    },
+    "zerebro": {
+      "mint": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "zerebro",
+        "symbol": "ZEREBRO",
+        "mcap_usd": 23608789.112447657,
+        "liquidity_usd": 1036554.3809567789,
+        "holder_count": 52790,
+        "mint_authority": null
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "intel-xstock": {
+      "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "jupiter": {
+        "name": "Intel xStock",
+        "symbol": "INTCx",
+        "mcap_usd": 22138357.532760054,
+        "liquidity_usd": 55773.726204532984,
+        "holder_count": 4916,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "popcat": {
+      "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Popcat",
+        "symbol": "POPCAT",
+        "mcap_usd": 23023071.05874425,
+        "liquidity_usd": 2367469.5403795643,
+        "holder_count": 142060,
+        "mint_authority": null
+      }
+    },
+    "cat-in-a-dogs-world": {
+      "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "cat in a dogs world",
+        "symbol": "MEW",
+        "mcap_usd": 22392182.051153705,
+        "liquidity_usd": 5404972.951396395,
+        "holder_count": 158798,
+        "mint_authority": null
+      }
+    },
+    "peanut-the-squirrel": {
+      "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Peanut the Squirrel",
+        "symbol": "Pnut",
+        "mcap_usd": 22181774.279751685,
+        "liquidity_usd": 1668076.8321840619,
+        "holder_count": 88614,
+        "mint_authority": null
+      }
+    },
+    "rekt-4": {
+      "mint": "vQoYWru2pbUdcVkUrRH74ktQDJgVjRcDvsoDbUzM5n9",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.28)",
+      "jupiter": {
+        "name": "Rekt",
+        "symbol": "REKT",
+        "mcap_usd": 111539.52083545635,
+        "liquidity_usd": 15929.205945500753,
+        "holder_count": 3148,
+        "mint_authority": "FRezYdxZSehoy28oQCgGA52yVeo5oGcYjMxYC3zEzvAF"
+      }
+    },
+    "sandisk-corporation-xstock": {
+      "mint": "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.14)",
+      "jupiter": {
+        "name": "Sandisk Corporation xStock",
+        "symbol": "SNDKx",
+        "mcap_usd": 29923119.217626303,
+        "liquidity_usd": 641.7717016304116,
+        "holder_count": 391,
+        "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj"
+      }
+    },
+    "paxos-standard": {
+      "mint": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.09)",
+      "jupiter": {
+        "name": "Pax Dollar",
+        "symbol": "USDP",
+        "mcap_usd": 1677729.0755632038,
+        "liquidity_usd": 185.10419394565344,
+        "holder_count": 170482,
+        "mint_authority": "D6ZBbWX2U1uVgcg9U9QvJVWDopD5EZgD1qUEKpnnREeG"
+      }
+    },
+    "metaplex": {
+      "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "Metaplex Token",
+        "symbol": "MPLX",
+        "mcap_usd": 20598271.97253469,
+        "liquidity_usd": 1618721.2961133146,
+        "holder_count": 27894,
+        "mint_authority": "BHkk3RTd4Ue6JnqXpa9QHTXbn575ycR8hxVmYx4E254k"
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "zylo-ecosystem": {
+      "mint": "HnGCbLLonRzNRAFHqv5AbvZ4FixMkUQztE2egh4sAmqZ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "jupiter": {
+        "name": "Zylo Ecosystem",
+        "symbol": "ZYLO",
+        "mcap_usd": 20991693.27830821,
+        "liquidity_usd": 10410.765391589546,
+        "holder_count": 5407,
+        "mint_authority": null
+      }
+    },
+    "alchemist-ai": {
+      "mint": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "Alchemist AI",
+        "symbol": "ALCH",
+        "mcap_usd": 20184942.877764687,
+        "liquidity_usd": 789649.9415035812,
+        "holder_count": 26829,
+        "mint_authority": null
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "ondo-magnificent-7-and-crypto-portfolio": {
+      "mint": "pvC4ogQRN4QtVwEVEB4gW1WADLCFkcTNuxvYVixondo",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 4.72)",
+      "jupiter": {
+        "name": "Ondo Magnificent 7 and Crypto Portfolio",
+        "symbol": "MAG7Xon",
+        "mcap_usd": 378.4060532464542,
+        "liquidity_usd": null,
+        "holder_count": 12,
+        "mint_authority": "APvFN35cdJDJjVAHQGWi8ujanTBBzpqK433wr7hz8BER"
+      }
+    },
+    "usdpt-western-union": {
+      "mint": "HVWf8JmLoHs99Lw8Psf3fyqAtA4crWxCPkrmSdNjhNH3",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "USDPT",
+        "symbol": "USDPT",
+        "mcap_usd": 19609547.889109552,
+        "liquidity_usd": 343.09928301280087,
+        "holder_count": 646,
+        "mint_authority": "C2QJ4HKLWzWRNprAmKoyd6YqXouVHFZuLKujdqtF4ZDt"
+      }
+    },
+    "troll-2": {
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "TROLL",
+        "symbol": "TROLL",
+        "mcap_usd": 19179005.42185988,
+        "liquidity_usd": 847359.5626701545,
+        "holder_count": 68707,
+        "mint_authority": null
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "silencio": {
+      "mint": "6aqQf9dsYAUwyW3jRawBBxZ1oy8ehmBYb519MhjV2eab",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.89)",
+      "jupiter": {
+        "name": "Silencio",
+        "symbol": "SLC",
+        "mcap_usd": 2370005.260215139,
+        "liquidity_usd": 129537.3040461921,
+        "holder_count": 226,
+        "mint_authority": "Af2D8Pq8eiSKR7WQqdoK1cL9vzpXHz2vA6qqYujHVU4A"
+      }
+    },
+    "moonbirds": {
+      "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Moonbirds",
+        "symbol": "BIRB",
+        "mcap_usd": 18332845.345077366,
+        "liquidity_usd": 1175520.6413282051,
+        "holder_count": 16330,
+        "mint_authority": null
+      }
+    },
+    "jupiter-lend-wsol": {
+      "mint": "2uQsyo1fXXQkDtcpXnLofWy88PxcvnfH2L8FPSE62FVU",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Jupiter Lend WSOL",
+        "symbol": "jlWSOL",
+        "mcap_usd": 18182946.750192065,
+        "liquidity_usd": 18182946.750192065,
+        "holder_count": 7315,
+        "mint_authority": "5nmGjA4s7ATzpBQXC5RNceRpaJ7pYw2wKsNBWyuSAZV6"
+      }
+    },
+    "magic-eden": {
+      "mint": "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Magic Eden",
+        "symbol": "ME",
+        "mcap_usd": 17955657.9482044,
+        "liquidity_usd": 113126.81460964796,
+        "holder_count": 151148,
+        "mint_authority": null
+      }
+    },
+    "neet": {
+      "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "NotInEmploymentEducationTraining",
+        "symbol": "neet",
+        "mcap_usd": 17196108.79690318,
+        "liquidity_usd": 797790.197362574,
+        "holder_count": 36187,
+        "mint_authority": null
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "solana-bridged-trx-solana": {
+      "mint": "GbbesPbaYh5uiAZSYNXTc7w9jty1rpg3P9L4JeN4LkKc",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "TRON",
+        "symbol": "TRX",
+        "mcap_usd": 15868013.490799569,
+        "liquidity_usd": 2842218.6938576037,
+        "holder_count": 11814,
+        "mint_authority": "2qzoaECQaWkGariCaJdTuwZP7WaNUNdykqGVx6K8SZLV"
+      }
+    },
+    "spacex-backpack-securities": {
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "SpaceX - Backpack Securities",
+        "symbol": "SPCX",
+        "mcap_usd": 15448215.942358108,
+        "liquidity_usd": 3748500.0740799643,
+        "holder_count": 184291,
+        "mint_authority": "HK6jF79duLLLfCMRQFBSgo6CgQ5mF4tFMFU7CmKcXctZ"
+      }
+    },
+    "tree-capital": {
+      "mint": "9gaCDFUN1Kvz1YfocbcowtzZq8PCebdfgT5AmJz5yEVY",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.78)",
+      "jupiter": {
+        "name": "Tree",
+        "symbol": "TREE",
+        "mcap_usd": 250638.7762341778,
+        "liquidity_usd": 101066.79838059217,
+        "holder_count": 60,
+        "mint_authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7"
+      }
+    },
+    "credible-finance": {
+      "mint": "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "jupiter": {
+        "name": "Credible Finance",
+        "symbol": "CRED",
+        "mcap_usd": 15030617.162970921,
+        "liquidity_usd": 1140478.2363017113,
+        "holder_count": 1957,
+        "mint_authority": "ATESfxbwt3SRhSHc4nbk8BG6P8Nm8TAjsHfQCbgC2er4"
+      }
+    },
+    "jupiter-lend-usdt": {
+      "mint": "Cmn4v2wipYV41dkakDvCgFJpxhtaaKt11NyWV8pjSE8A",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.01)",
+      "jupiter": {
+        "name": "Jupiter Lend USDT",
+        "symbol": "jlUSDT",
+        "mcap_usd": 15001229.213798016,
+        "liquidity_usd": 15001229.213798016,
+        "holder_count": 2407,
+        "mint_authority": "5nmGjA4s7ATzpBQXC5RNceRpaJ7pYw2wKsNBWyuSAZV6"
+      }
+    },
+    "schuman-europ": {
+      "mint": "euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.79)",
+      "jupiter": {
+        "name": "EUR\u00d8P",
+        "symbol": "EUROP",
+        "mcap_usd": 2400723.4964339808,
+        "liquidity_usd": 115738.93582723888,
+        "holder_count": 151,
+        "mint_authority": "3t3X4xqXbRDksat5cPjfHoWftvTwpHEj9c7tWMVvNPAh"
+      }
+    },
+    "anonymous-cat": {
+      "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "jupiter": {
+        "name": "Anonymous Cat",
+        "symbol": "ZCAT",
+        "mcap_usd": 13333150.128328351,
+        "liquidity_usd": 247512.81070384927,
+        "holder_count": 29981,
+        "mint_authority": null
+      }
+    },
+    "pumpcade": {
+      "mint": "Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "PUMPCADE",
+        "symbol": "PUMPCADE",
+        "mcap_usd": 13983049.006851302,
+        "liquidity_usd": 286420.6360219603,
+        "holder_count": 5198,
+        "mint_authority": null
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "super-inu-2": {
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "Super Inu",
+        "symbol": "SI",
+        "mcap_usd": 13445230.662002517,
+        "liquidity_usd": 540715.7123286724,
+        "holder_count": 50322,
+        "mint_authority": null
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "portal-2": {
+      "mint": "FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 3.06); verified by CoinGecko contract lookup",
+      "jupiter": {
+        "name": "Portal",
+        "symbol": "PORTAL",
+        "mcap_usd": 11496.971142076116,
+        "liquidity_usd": 4.7377734767999,
+        "holder_count": 484,
+        "mint_authority": "9TYsCtMbU65EdD883WxQ4eNqYZ3VxVKsiLRuMb6PddJa"
+      },
+      "verified_via": "coingecko /coins/solana/contract/{mint}"
+    },
+    "croatian-ff-fan-token": {
+      "mint": "EWhqwYvieNsYCbn5Mb71ZopXYqiMvHmSfV2dUYNpdv2M",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.59)",
+      "jupiter": {
+        "name": "Vatreni Token",
+        "symbol": "VATRENI",
+        "mcap_usd": 3382695.3620831454,
+        "liquidity_usd": 27397.873355390053,
+        "holder_count": 73,
+        "mint_authority": "ADv8Mc2hLBNmNThovv7EWKnzAK5xd5uBKbALPaPi4SFT"
+      }
+    },
+    "stepn": {
+      "mint": "7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.27)",
+      "jupiter": {
+        "name": "GMT",
+        "symbol": "GMT",
+        "mcap_usd": 6974424.791536546,
+        "liquidity_usd": 1370.9574976814988,
+        "holder_count": 418015,
+        "mint_authority": null
+      }
+    },
+    "concierge-io": {
+      "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.24)",
+      "jupiter": {
+        "name": "Ava AI",
+        "symbol": "AVA",
+        "mcap_usd": 7466818.460532025,
+        "liquidity_usd": 456039.919456711,
+        "holder_count": 47542,
+        "mint_authority": null
+      }
+    },
+    "swissborg": {
+      "mint": "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "basic-attention-token": {
+      "mint": "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "ozapay": {
+      "mint": "BNpRagRShfkNd9hg3QRDWuJADH7j187jViNTnHMvhWL5",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "non-playable-coin": {
+      "mint": "BeGY8KqKxboEwRbJd1q9H2K829jS4Rc5dEyNMYXCbV5p",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "aethir": {
+      "mint": "Dm5BxyMetG3Aq5PaG1BrG7rBYqEMtnkjvPNMExfacVk7",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "capybobo": {
+      "mint": "D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "prize-protocol": {
+      "mint": "9DPToU6fkfE49vM7LqjjtK6BFfKKuAVrQDaKAnwXSDy9",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "baby-doge-coin": {
+      "mint": "7dUKUopcNWW6CcU4eRxCHh1uiMh32zDrmGf6ufqhxann",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "holoworld": {
+      "mint": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    },
+    "loaded-lions": {
+      "mint": "7kN5FQMD8ja4bzysEgc5FXmryKd6gCgjiWnhksjHCFb3",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "verified_via": "coingecko /coins/solana/contract/{mint}",
+      "jupiter": {}
+    }
+  }
+}

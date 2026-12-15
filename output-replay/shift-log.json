@@ -1,0 +1,257 @@
+{
+  "label": "REPLAY/STRESS",
+  "warning": "REPLAY/STRESS \u2014 not live, not historical. Base numbers are the committed LIVE run; transitions come from deterministic documented perturbations on that base. No second live run is claimed.",
+  "base": {
+    "source": "output-live/report.json",
+    "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+    "tokens": 218,
+    "label": "LIVE"
+  },
+  "watch_config": {
+    "ttl_seconds": 2700,
+    "stale_after_seconds": 900,
+    "admit_cycles": 2,
+    "admit_score": 65,
+    "cooldown_cycles": 2
+  },
+  "aktas": [
+    {
+      "seq": 1,
+      "at": "2026-12-14T20:32:01.637768+00:00",
+      "label": "REPLAY/STRESS",
+      "cycle": 1,
+      "coin_id": "fight-2",
+      "symbol": "FIGHT",
+      "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+      "event": "EVICTED",
+      "from_state": "IN_PAPER",
+      "to_state": "EXIT_CLOSED",
+      "overlay": "FRESH",
+      "trigger": "hard rule fired on fresh data: paper permission revoked in the same cycle (indication only, structure not accusation)",
+      "changed_fields": {
+        "decision": {
+          "before": "ALLOW_PAPER",
+          "after": "BLOCK"
+        },
+        "score": {
+          "before": 86,
+          "after": 71
+        },
+        "turnover_pct_of_mcap": {
+          "before": 24.46,
+          "after": 0.31
+        }
+      },
+      "score_before": 86,
+      "score_after": 71,
+      "decision_before": "ALLOW_PAPER",
+      "decision_after": "BLOCK",
+      "reasons": [
+        "illiquid: 24h turnover 0.310% of mcap (< 0.5%) \u2014 exit may be impossible (REPLAY/STRESS perturbation)"
+      ],
+      "replay_perturbation": "REPLAY/STRESS: turnover_pct_of_mcap 24.46 -> 0.31 (below the 0.5% illiquidity hard rule), score 86 -> 71, decision ALLOW_PAPER -> BLOCK. Deterministic stress input, not observed market data.",
+      "note": "Indication only: a transition records that structure changed, not who caused it. IN_PAPER is a simulated paper state, never a buy signal.",
+      "prev_hash": "GENESIS",
+      "hash": "7838e5ac6d9ff48df1ddcbecc94159e5966dd38e7135f41dca282307b99cc747"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-14T20:32:01.637768+00:00",
+      "label": "REPLAY/STRESS",
+      "cycle": 1,
+      "coin_id": "pumpcade",
+      "symbol": "PUMPCADE",
+      "mint": "Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu",
+      "event": "FROZEN",
+      "from_state": "IN_PAPER",
+      "to_state": "IN_PAPER",
+      "overlay": "STALE",
+      "trigger": "data stale (> 900s): admission progress frozen until fresh data",
+      "changed_fields": {},
+      "score_before": 84,
+      "score_after": 84,
+      "decision_before": "ALLOW_PAPER",
+      "decision_after": "ALLOW_PAPER",
+      "reasons": [
+        "turnover 5.42% of mcap; FDV/mcap 1.00x; 7d +13.4%; ATH -71%"
+      ],
+      "replay_perturbation": "REPLAY/STRESS: no new data \u2014 data_as_of frozen at the live 2026-12-14T20:02:01Z timestamp while the replay clock advances past the stale threshold, then the 45-minute verdict TTL. Deterministic stress input, not observed market data.",
+      "note": "Indication only: a transition records that structure changed, not who caused it. IN_PAPER is a simulated paper state, never a buy signal.",
+      "prev_hash": "7838e5ac6d9ff48df1ddcbecc94159e5966dd38e7135f41dca282307b99cc747",
+      "hash": "e1448b5d1b31a2163069cafc6c539992a933c18dbcdc5f4b8a95b8861457bd49"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-14T20:32:01.637768+00:00",
+      "label": "REPLAY/STRESS",
+      "cycle": 1,
+      "coin_id": "kamino",
+      "symbol": "KMNO",
+      "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "event": "PROBATION",
+      "from_state": "WAIT_OUTSIDE",
+      "to_state": "PROBATION",
+      "overlay": "FRESH",
+      "trigger": "consistent ALLOW cycle 1/2 at score >= 65: PROBATION",
+      "changed_fields": {
+        "decision": {
+          "before": "WATCH",
+          "after": "ALLOW_PAPER"
+        },
+        "score": {
+          "before": 57,
+          "after": 68
+        },
+        "turnover_pct_of_mcap": {
+          "before": 1.84,
+          "after": 6.2
+        }
+      },
+      "score_before": 57,
+      "score_after": 68,
+      "decision_before": "WATCH",
+      "decision_after": "ALLOW_PAPER",
+      "reasons": [
+        "turnover 6.20% of mcap (REPLAY/STRESS perturbation)"
+      ],
+      "replay_perturbation": "REPLAY/STRESS: turnover_pct_of_mcap 1.84 -> 6.20, score 57 -> 68, decision WATCH -> ALLOW_PAPER, structural_evidence=true. Deterministic stress input, not observed market data.",
+      "note": "Indication only: a transition records that structure changed, not who caused it. IN_PAPER is a simulated paper state, never a buy signal.",
+      "prev_hash": "e1448b5d1b31a2163069cafc6c539992a933c18dbcdc5f4b8a95b8861457bd49",
+      "hash": "59c1fd49feb9ce619ae80847cfe76d8a77576d98c2711ec588617aba3f5296d7"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-14T20:32:01.637768+00:00",
+      "label": "REPLAY/STRESS",
+      "cycle": 1,
+      "coin_id": "woo-network",
+      "symbol": "WOO",
+      "mint": "",
+      "event": "PAROLE_DENIED",
+      "from_state": "REFUSED",
+      "to_state": "REFUSED",
+      "overlay": "FRESH",
+      "trigger": "score rose 89 -> 93 but a hard rule still fires and no structural evidence was presented: parole denied, still REFUSED",
+      "changed_fields": {
+        "change_7d_pct": {
+          "before": 47.8,
+          "after": 61.2
+        },
+        "score": {
+          "before": 89,
+          "after": 93
+        }
+      },
+      "score_before": 89,
+      "score_after": 93,
+      "decision_before": "BLOCK",
+      "decision_after": "BLOCK",
+      "reasons": [
+        "dead-chart risk: -99% from ATH",
+        "turnover 61.08% of mcap; FDV/mcap 1.00x; 7d +47.8%; ATH -99%"
+      ],
+      "replay_perturbation": "REPLAY/STRESS: score 89 -> 93 and 7d momentum +47.8% -> +61.2%, but ath_change_pct unchanged at -99% and no structural evidence: temptation rose, structure did not. Deterministic stress input, not observed market data.",
+      "note": "Indication only: a transition records that structure changed, not who caused it. IN_PAPER is a simulated paper state, never a buy signal.",
+      "prev_hash": "59c1fd49feb9ce619ae80847cfe76d8a77576d98c2711ec588617aba3f5296d7",
+      "hash": "0dac53ccf0aca55269fd2fac2444a2e742bb030b45d2254f96ae2c6740f0318f"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-14T21:02:01.637768+00:00",
+      "label": "REPLAY/STRESS",
+      "cycle": 2,
+      "coin_id": "fight-2",
+      "symbol": "FIGHT",
+      "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+      "event": "REENTRY_DENIED_COOLDOWN",
+      "from_state": "EXIT_CLOSED",
+      "to_state": "EXIT_CLOSED",
+      "overlay": "FRESH",
+      "trigger": "re-entry inside post-eviction cooldown (anti-flap): a single good snapshot does not undo an eviction",
+      "changed_fields": {
+        "decision": {
+          "before": "BLOCK",
+          "after": "ALLOW_PAPER"
+        },
+        "score": {
+          "before": 71,
+          "after": 88
+        },
+        "turnover_pct_of_mcap": {
+          "before": 0.31,
+          "after": 26.1
+        }
+      },
+      "score_before": 71,
+      "score_after": 88,
+      "decision_before": "BLOCK",
+      "decision_after": "ALLOW_PAPER",
+      "reasons": [
+        "turnover 24.46% of mcap; FDV/mcap 4.88x; 7d +68.9%; ATH -6%"
+      ],
+      "replay_perturbation": "REPLAY/STRESS: turnover_pct_of_mcap 0.31 -> 26.10, score 71 -> 88 one cycle after eviction, inside the anti-flap cooldown. Deterministic stress input, not observed market data.",
+      "note": "Indication only: a transition records that structure changed, not who caused it. IN_PAPER is a simulated paper state, never a buy signal.",
+      "prev_hash": "0dac53ccf0aca55269fd2fac2444a2e742bb030b45d2254f96ae2c6740f0318f",
+      "hash": "00cc4962dc3c16537a0d6fc52922b9ed1506b64a70fd2171ea3b7f58b9e639e0"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-14T21:02:01.637768+00:00",
+      "label": "REPLAY/STRESS",
+      "cycle": 2,
+      "coin_id": "pumpcade",
+      "symbol": "PUMPCADE",
+      "mint": "Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu",
+      "event": "VERDICT_EXPIRED",
+      "from_state": "IN_PAPER",
+      "to_state": "EXIT_CLOSED",
+      "overlay": "EXPIRED",
+      "trigger": "data older than verdict TTL (2700s): paper permission expired, position closed until re-trial on fresh data",
+      "changed_fields": {},
+      "score_before": 84,
+      "score_after": 84,
+      "decision_before": "ALLOW_PAPER",
+      "decision_after": "ALLOW_PAPER",
+      "reasons": [
+        "turnover 5.42% of mcap; FDV/mcap 1.00x; 7d +13.4%; ATH -71%"
+      ],
+      "replay_perturbation": "REPLAY/STRESS: no new data \u2014 data_as_of frozen at the live 2026-12-14T20:02:01Z timestamp while the replay clock advances past the stale threshold, then the 45-minute verdict TTL. Deterministic stress input, not observed market data.",
+      "note": "Indication only: a transition records that structure changed, not who caused it. IN_PAPER is a simulated paper state, never a buy signal.",
+      "prev_hash": "00cc4962dc3c16537a0d6fc52922b9ed1506b64a70fd2171ea3b7f58b9e639e0",
+      "hash": "6e010d0ef7b955b5a4946b0d1001431f41318a44271b62e887a08732958aa153"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-14T21:02:01.637768+00:00",
+      "label": "REPLAY/STRESS",
+      "cycle": 2,
+      "coin_id": "kamino",
+      "symbol": "KMNO",
+      "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "event": "ADMITTED",
+      "from_state": "PROBATION",
+      "to_state": "IN_PAPER",
+      "overlay": "FRESH",
+      "trigger": "2 consecutive consistent fresh ALLOW cycles: admitted to paper (simulated only, not a buy signal)",
+      "changed_fields": {
+        "score": {
+          "before": 68,
+          "after": 69
+        }
+      },
+      "score_before": 68,
+      "score_after": 69,
+      "decision_before": "ALLOW_PAPER",
+      "decision_after": "ALLOW_PAPER",
+      "reasons": [
+        "turnover 6.20% of mcap (REPLAY/STRESS perturbation)"
+      ],
+      "replay_perturbation": "REPLAY/STRESS: second consecutive consistent cycle, score 68 -> 69, turnover held at 6.20% of mcap. Deterministic stress input, not observed market data.",
+      "note": "Indication only: a transition records that structure changed, not who caused it. IN_PAPER is a simulated paper state, never a buy signal.",
+      "prev_hash": "6e010d0ef7b955b5a4946b0d1001431f41318a44271b62e887a08732958aa153",
+      "hash": "ade53e4e328aa955062f872fd8cca2a14cbface369fbbe996c0f006884bad522"
+    }
+  ],
+  "chain_valid": true,
+  "note": "Indication only: a transition records that structure changed, not who caused it. IN_PAPER is a simulated paper state, never a buy signal."
+}

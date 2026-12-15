@@ -1,0 +1,202 @@
+[
+  {
+    "seq": 1,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "fight-2",
+    "symbol": "FIGHT",
+    "decision": "ALLOW_PAPER",
+    "score": 86,
+    "notional_usd": 500.0,
+    "price_usd": 0.03954387,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.64); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "GENESIS",
+    "hash": "213f57c5d82e8900bd3137d1d52a4443e98d02b3587ce576ef268f2fae85875d"
+  },
+  {
+    "seq": 2,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "pumpcade",
+    "symbol": "PUMPCADE",
+    "decision": "ALLOW_PAPER",
+    "score": 84,
+    "notional_usd": 500.0,
+    "price_usd": 0.01405683,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "213f57c5d82e8900bd3137d1d52a4443e98d02b3587ce576ef268f2fae85875d",
+    "hash": "b8b89d479fb41850ea89ae462673d494ad12d4316c86008fcc01c6add48bde5c"
+  },
+  {
+    "seq": 3,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "jelly-my-jelly",
+    "symbol": "JELLYJELLY",
+    "decision": "ALLOW_PAPER",
+    "score": 82,
+    "notional_usd": 500.0,
+    "price_usd": 0.04884554,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "b8b89d479fb41850ea89ae462673d494ad12d4316c86008fcc01c6add48bde5c",
+    "hash": "9c0bbcc2c7f439879b3669c3bffd8ec504370bf1547a6c315ac23673b58ebdce"
+  },
+  {
+    "seq": 4,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "stonk-3",
+    "symbol": "STONK",
+    "decision": "ALLOW_PAPER",
+    "score": 82,
+    "notional_usd": 500.0,
+    "price_usd": 0.056687,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "9c0bbcc2c7f439879b3669c3bffd8ec504370bf1547a6c315ac23673b58ebdce",
+    "hash": "bb7bb571a27ba74cf2f02166fc3631eefc8ba2e87c1f252ee788fb6eeb99391e"
+  },
+  {
+    "seq": 5,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "zerebro",
+    "symbol": "ZEREBRO",
+    "decision": "ALLOW_PAPER",
+    "score": 80,
+    "notional_usd": 500.0,
+    "price_usd": 0.0237001,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "bb7bb571a27ba74cf2f02166fc3631eefc8ba2e87c1f252ee788fb6eeb99391e",
+    "hash": "bd5fac03e7414ae1df9a8d67c3e500edbc9a2dc05a024328e3873a1a184ebe8a"
+  },
+  {
+    "seq": 6,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "metaplex",
+    "symbol": "MPLX",
+    "decision": "ALLOW_PAPER",
+    "score": 80,
+    "notional_usd": 500.0,
+    "price_usd": 0.04387289,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "bd5fac03e7414ae1df9a8d67c3e500edbc9a2dc05a024328e3873a1a184ebe8a",
+    "hash": "842006824e83760ee76a9ebc6b23a33dac423024c082f65bb9aceea471cd8918"
+  },
+  {
+    "seq": 7,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "alchemist-ai",
+    "symbol": "ALCH",
+    "decision": "ALLOW_PAPER",
+    "score": 80,
+    "notional_usd": 500.0,
+    "price_usd": 0.02014831,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "842006824e83760ee76a9ebc6b23a33dac423024c082f65bb9aceea471cd8918",
+    "hash": "df1d5075f7b17e70581108a8242c72de3d03b089eb9baf1dfb352a219a03d64d"
+  },
+  {
+    "seq": 8,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "troll-2",
+    "symbol": "TROLL",
+    "decision": "ALLOW_PAPER",
+    "score": 80,
+    "notional_usd": 500.0,
+    "price_usd": 0.01921485,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "df1d5075f7b17e70581108a8242c72de3d03b089eb9baf1dfb352a219a03d64d",
+    "hash": "47e92360ee5158083ced18837d874293256468eb4d9cd5379d5f77595f03f9b9"
+  },
+  {
+    "seq": 9,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "neet",
+    "symbol": "NEET",
+    "decision": "ALLOW_PAPER",
+    "score": 80,
+    "notional_usd": 500.0,
+    "price_usd": 0.01714309,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "47e92360ee5158083ced18837d874293256468eb4d9cd5379d5f77595f03f9b9",
+    "hash": "aabb6f03614b90846c53ee498c9549d4c19cedeb60c792915b08bfe7ca31b4f7"
+  },
+  {
+    "seq": 10,
+    "at": "2026-12-14T20:02:01.637768+00:00",
+    "action": "PAPER_BUY",
+    "coin_id": "super-inu-2",
+    "symbol": "SI",
+    "decision": "ALLOW_PAPER",
+    "score": 80,
+    "notional_usd": 500.0,
+    "price_usd": 0.01347145,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    },
+    "prev_hash": "aabb6f03614b90846c53ee498c9549d4c19cedeb60c792915b08bfe7ca31b4f7",
+    "hash": "7b292399b9bba966282aabe6e0a1de998ba681eca7e095589efe14b59d637853"
+  }
+]

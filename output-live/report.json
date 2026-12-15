@@ -1,0 +1,4102 @@
+[
+  {
+    "coin_id": "fight-2",
+    "symbol": "FIGHT",
+    "score": 86,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 24.46% of mcap; FDV/mcap 4.88x; 7d +68.9%; ATH -6%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.64); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "pumpcade",
+    "symbol": "PUMPCADE",
+    "score": 84,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 5.42% of mcap; FDV/mcap 1.00x; 7d +13.4%; ATH -71%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Eg2ymQ2aQqjMcibnmTt8erC6Tvk9PVpJZCxvVPJz2agu",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "jelly-my-jelly",
+    "symbol": "JELLYJELLY",
+    "score": 82,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 6.33% of mcap; FDV/mcap 1.00x; 7d +23.9%; ATH -90%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "stonk-3",
+    "symbol": "STONK",
+    "score": 82,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 5.15% of mcap; FDV/mcap 1.00x; 7d +19.3%; ATH -86%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "zerebro",
+    "symbol": "ZEREBRO",
+    "score": 80,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 16.44% of mcap; FDV/mcap 1.00x; 7d +2.1%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "metaplex",
+    "symbol": "MPLX",
+    "score": 80,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 12.18% of mcap; FDV/mcap 2.12x; 7d +8.3%; ATH -95%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "alchemist-ai",
+    "symbol": "ALCH",
+    "score": 80,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 7.63% of mcap; FDV/mcap 1.00x; 7d -5.3%; ATH -92%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "troll-2",
+    "symbol": "TROLL",
+    "score": 80,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 5.38% of mcap; FDV/mcap 1.00x; 7d -1.4%; ATH -93%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "neet",
+    "symbol": "NEET",
+    "score": 80,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 5.14% of mcap; FDV/mcap 1.00x; 7d -14.2%; ATH -69%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "super-inu-2",
+    "symbol": "SI",
+    "score": 80,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 12.18% of mcap; FDV/mcap 1.00x; 7d -4.3%; ATH -80%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "meta-2-2",
+    "symbol": "META",
+    "score": 79,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 4.75% of mcap; FDV/mcap 1.00x; 7d +5.2%; ATH -82%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "sanctum-2",
+    "symbol": "SANC",
+    "score": 79,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 6.71% of mcap; FDV/mcap 1.50x; 7d +2.2%; ATH -92%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.03)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "moo-deng",
+    "symbol": "MOODENG",
+    "score": 78,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 13.66% of mcap; FDV/mcap 1.00x; 7d -8.0%; ATH -96%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "moonbirds",
+    "symbol": "BIRB",
+    "score": 78,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 33.60% of mcap; FDV/mcap 3.51x; 7d +13.6%; ATH -87%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "comedian",
+    "symbol": "BAN",
+    "score": 77,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 2.81% of mcap; FDV/mcap 1.00x; 7d +41.5%; ATH -86%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "holoworld",
+    "symbol": "HOLO",
+    "score": 77,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 5.33% of mcap; FDV/mcap 2.28x; 7d +5.4%; ATH -96%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "useless-3",
+    "symbol": "USELESS",
+    "score": 76,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 10.46% of mcap; FDV/mcap 1.00x; 7d -1.2%; ATH -82%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "ai-rig-complex",
+    "symbol": "ARC",
+    "score": 75,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 6.40% of mcap; FDV/mcap 1.00x; 7d -22.4%; ATH -96%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "silencio",
+    "symbol": "SLC",
+    "score": 75,
+    "grade": "A",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 1.69% of mcap; FDV/mcap 2.66x; 7d +38.0%; ATH -18%"
+    ],
+    "max_paper_allocation_pct": 5.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "6aqQf9dsYAUwyW3jRawBBxZ1oy8ehmBYb519MhjV2eab",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.89)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "zebec-network",
+    "symbol": "ZBCN",
+    "score": 74,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 5.56% of mcap; FDV/mcap 1.00x; 7d -5.2%; ATH -81%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "basic-attention-token",
+    "symbol": "BAT",
+    "score": 74,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 12.13% of mcap; FDV/mcap 1.00x; 7d -3.5%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "orca",
+    "symbol": "ORCA",
+    "score": 74,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 10.22% of mcap; FDV/mcap 1.23x; 7d -8.9%; ATH -95%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "meteora",
+    "symbol": "MET",
+    "score": 73,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 4.68% of mcap; FDV/mcap 1.74x; 7d -3.2%; ATH -77%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "grass",
+    "symbol": "GRASS",
+    "score": 72,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 4.83% of mcap; FDV/mcap 1.36x; 7d +9.7%; ATH -92%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.13)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "bonk",
+    "symbol": "BONK",
+    "score": 72,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 8.15% of mcap; FDV/mcap 1.00x; 7d -4.1%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "pudgy-penguins",
+    "symbol": "PENGU",
+    "score": 69,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 56.72% of mcap; FDV/mcap 1.22x; 7d -10.1%; ATH -95%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.08)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "chip-2",
+    "symbol": "CHIP",
+    "score": 69,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 15.11% of mcap; FDV/mcap 5.00x; 7d -8.2%; ATH -87%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.14)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "injective-protocol",
+    "symbol": "INJ",
+    "score": 67,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 6.74% of mcap; FDV/mcap 1.00x; 7d -10.2%; ATH -91%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.61)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "arcium",
+    "symbol": "ARX",
+    "score": 66,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 4.00% of mcap; FDV/mcap 4.79x; 7d -17.6%; ATH -68%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "zama",
+    "symbol": "ZAMA",
+    "score": 65,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 6.32% of mcap; FDV/mcap 4.66x; 7d -25.6%; ATH -68%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.11)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "seeker",
+    "symbol": "SKR",
+    "score": 65,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 2.41% of mcap; FDV/mcap 1.44x; 7d -1.7%; ATH -85%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "collector-crypt",
+    "symbol": "CARDS",
+    "score": 64,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 2.29% of mcap; FDV/mcap 2.20x; 7d +7.6%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "baby-doge-coin",
+    "symbol": "BABYDOGE",
+    "score": 64,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 2.52% of mcap; FDV/mcap 2.28x; 7d -3.9%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "7dUKUopcNWW6CcU4eRxCHh1uiMh32zDrmGf6ufqhxann",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "raydium",
+    "symbol": "RAY",
+    "score": 62,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 3.78% of mcap; FDV/mcap 2.05x; 7d -8.7%; ATH -94%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "ore",
+    "symbol": "ORE",
+    "score": 62,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 1.56% of mcap; FDV/mcap 1.00x; 7d +8.8%; ATH -95%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "anonymous-cat",
+    "symbol": "ZCAT",
+    "score": 62,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 1.94% of mcap; FDV/mcap 1.00x; 7d -13.7%; ATH -92%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "pyth-network",
+    "symbol": "PYTH",
+    "score": 61,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 2.85% of mcap; FDV/mcap 1.27x; 7d +0.7%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "soon-2",
+    "symbol": "SOON",
+    "score": 61,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 2.32% of mcap; FDV/mcap 1.53x; 7d +3.4%; ATH -95%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.32)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "debridge",
+    "symbol": "DBR",
+    "score": 61,
+    "grade": "B",
+    "decision": "ALLOW_PAPER",
+    "reasons": [
+      "turnover 1.82% of mcap; FDV/mcap 1.53x; 7d +2.0%; ATH -76%"
+    ],
+    "max_paper_allocation_pct": 3.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "starpower",
+    "symbol": "STAR",
+    "score": 89,
+    "grade": "A",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 5.69% of mcap; FDV/mcap 1.37x; 7d +50.6%; ATH -85%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "rif-token",
+    "symbol": "RIF",
+    "score": 82,
+    "grade": "A",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 19.37% of mcap; FDV/mcap 1.00x; 7d +15.7%; ATH -92%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "flock-2",
+    "symbol": "FLOCK",
+    "score": 79,
+    "grade": "A",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 15.47% of mcap; FDV/mcap 1.88x; 7d +7.9%; ATH -96%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "home",
+    "symbol": "HOME",
+    "score": 75,
+    "grade": "A",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 15.40% of mcap; FDV/mcap 2.28x; 7d -5.7%; ATH -96%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "zignaly",
+    "symbol": "ZIG",
+    "score": 73,
+    "grade": "B",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 4.46% of mcap; FDV/mcap 1.39x; 7d -16.0%; ATH -89%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "virtual-protocol",
+    "symbol": "VIRTUAL",
+    "score": 71,
+    "grade": "B",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 5.54% of mcap; FDV/mcap 1.52x; 7d -3.2%; ATH -95%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "pancakeswap-token",
+    "symbol": "CAKE",
+    "score": 69,
+    "grade": "B",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 6.17% of mcap; FDV/mcap 1.04x; 7d +4.2%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "bless-2",
+    "symbol": "BLESS",
+    "score": 61,
+    "grade": "B",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 11.76% of mcap; FDV/mcap 5.43x; 7d -51.9%; ATH -95%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "backpack",
+    "symbol": "BP",
+    "score": 57,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "turnover 2.37% of mcap; FDV/mcap 4.00x; 7d -5.0%; ATH -65%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "kamino",
+    "symbol": "KMNO",
+    "score": 57,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "turnover 1.84% of mcap; FDV/mcap 1.61x; 7d -3.1%; ATH -93%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "unitas",
+    "symbol": "UP",
+    "score": 57,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 2.50% of mcap; FDV/mcap 3.47x; 7d -37.6%; ATH -81%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "dog-go-to-the-moon-rune",
+    "symbol": "DOG",
+    "score": 55,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "turnover 1.41% of mcap; FDV/mcap 1.00x; 7d -9.1%; ATH -94%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "dog1viwbb2vWDpER5FrJ4YFG6gq6XuyFohUe9TXN65u",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "zylo-ecosystem",
+    "symbol": "ZYLO",
+    "score": 53,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "turnover 0.59% of mcap; FDV/mcap 1.04x; 7d -1.7%; ATH -41%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "HnGCbLLonRzNRAFHqv5AbvZ4FixMkUQztE2egh4sAmqZ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "non-playable-coin",
+    "symbol": "NPC",
+    "score": 52,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "turnover 1.00% of mcap; FDV/mcap 1.00x; 7d -2.2%; ATH -87%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "BeGY8KqKxboEwRbJd1q9H2K829jS4Rc5dEyNMYXCbV5p",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "spx6900",
+    "symbol": "SPX",
+    "score": 47,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "Solana mint not resolved from public sources in this run; paper entry requires a verified mint",
+      "turnover 1.07% of mcap; FDV/mcap 1.00x; 7d -8.1%; ATH -90%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "capybobo",
+    "symbol": "PYBOBO",
+    "score": 47,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "turnover 0.69% of mcap; FDV/mcap 1.35x; 7d -7.3%; ATH -72%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "nosana",
+    "symbol": "NOS",
+    "score": 46,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "turnover 0.58% of mcap; FDV/mcap 1.00x; 7d -2.4%; ATH -96%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "instadapp",
+    "symbol": "FLUID",
+    "score": 45,
+    "grade": "C",
+    "decision": "WATCH",
+    "reasons": [
+      "turnover 0.81% of mcap; FDV/mcap 1.19x; 7d -9.0%; ATH -96%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.29)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "woo-network",
+    "symbol": "WOO",
+    "score": 89,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 61.08% of mcap; FDV/mcap 1.00x; 7d +47.8%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "portal-2",
+    "symbol": "PORTAL",
+    "score": 85,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 99.48% of mcap; FDV/mcap 1.12x; 7d +33.4%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 3.06); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "apecoin",
+    "symbol": "APE",
+    "score": 82,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 17.80% of mcap; FDV/mcap 1.00x; 7d +27.6%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.61); verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "sushi",
+    "symbol": "SUSHI",
+    "score": 79,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 7.16% of mcap; FDV/mcap 1.02x; 7d +4.2%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "popcat",
+    "symbol": "POPCAT",
+    "score": 79,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 13.12% of mcap; FDV/mcap 1.00x; 7d -1.7%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "cat-in-a-dogs-world",
+    "symbol": "MEW",
+    "score": 79,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -98% from ATH",
+      "turnover 6.66% of mcap; FDV/mcap 1.00x; 7d -2.7%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "carv",
+    "symbol": "CARV",
+    "score": 79,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -98% from ATH",
+      "turnover 5.74% of mcap; FDV/mcap 1.33x; 7d +3.5%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "book-of-meme",
+    "symbol": "BOME",
+    "score": 78,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 18.89% of mcap; FDV/mcap 1.00x; 7d -4.1%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "bio-protocol",
+    "symbol": "BIO",
+    "score": 78,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 23.14% of mcap; FDV/mcap 1.55x; 7d -2.3%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "peanut-the-squirrel",
+    "symbol": "PNUT",
+    "score": 78,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 33.12% of mcap; FDV/mcap 1.00x; 7d -7.0%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "magic-eden",
+    "symbol": "ME",
+    "score": 78,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 21.04% of mcap; FDV/mcap 1.57x; 7d +0.2%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "concierge-io",
+    "symbol": "AVA",
+    "score": 78,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -97% from ATH",
+      "turnover 11.54% of mcap; FDV/mcap 1.07x; 7d -4.8%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.24)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "melania-meme",
+    "symbol": "MELANIA",
+    "score": 77,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 10.04% of mcap; FDV/mcap 1.00x; 7d +1.1%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "threshold-network-token",
+    "symbol": "T",
+    "score": 77,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 4.36% of mcap; FDV/mcap 1.00x; 7d +6.0%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "io",
+    "symbol": "IO",
+    "score": 77,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 11.60% of mcap; FDV/mcap 1.79x; 7d +4.4%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "stepn",
+    "symbol": "GMT",
+    "score": 77,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 48.82% of mcap; FDV/mcap 1.63x; 7d -1.3%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.27)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "fartcoin",
+    "symbol": "FARTCOIN",
+    "score": 75,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -98% from ATH",
+      "turnover 11.48% of mcap; FDV/mcap 1.00x; 7d -8.4%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "ordinals",
+    "symbol": "ORDI",
+    "score": 75,
+    "grade": "A",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -98% from ATH",
+      "turnover 11.44% of mcap; FDV/mcap 1.00x; 7d -9.5%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "chiliz",
+    "symbol": "CHZ",
+    "score": 74,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 13.74% of mcap; FDV/mcap 1.00x; 7d -7.3%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "6eftxVbSAunVEoxUWdGhPdxg5UdsJ8Wkwy5w5YFuxouw",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.61)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "gala",
+    "symbol": "GALA",
+    "score": 74,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 12.40% of mcap; FDV/mcap 1.00x; 7d -11.5%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "eEUiUs4JWYZrp72djAGF1A8PhpR6rHphGeGN7GbVLp6",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.79)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "wormhole",
+    "symbol": "W",
+    "score": 74,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 12.76% of mcap; FDV/mcap 1.44x; 7d -7.3%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "jito-governance-token",
+    "symbol": "JTO",
+    "score": 73,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -97% from ATH",
+      "turnover 11.32% of mcap; FDV/mcap 1.81x; 7d -0.6%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "aethir",
+    "symbol": "ATH",
+    "score": 72,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -98% from ATH",
+      "turnover 8.50% of mcap; FDV/mcap 2.09x; 7d -12.1%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Dm5BxyMetG3Aq5PaG1BrG7rBYqEMtnkjvPNMExfacVk7",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "helium",
+    "symbol": "HNT",
+    "score": 72,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 3.90% of mcap; FDV/mcap 1.00x; 7d -8.1%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "dogwifcoin",
+    "symbol": "WIF",
+    "score": 71,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -98% from ATH",
+      "turnover 19.26% of mcap; FDV/mcap 1.00x; 7d -12.0%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "zetachain",
+    "symbol": "ZETA",
+    "score": 67,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 17.82% of mcap; FDV/mcap 1.20x; 7d -56.3%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.07)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "official-trump",
+    "symbol": "TRUMP",
+    "score": 66,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 69.28% of mcap; FDV/mcap 3.09x; 7d -0.3%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "world-liberty-financial",
+    "symbol": "WLFI",
+    "score": 65,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -98% from ATH",
+      "turnover 22.91% of mcap; FDV/mcap 3.62x; 7d -8.9%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.54)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "starknet",
+    "symbol": "STRK",
+    "score": 64,
+    "grade": "B",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 42.12% of mcap; FDV/mcap 1.29x; 7d -23.2%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "doublezero",
+    "symbol": "2Z",
+    "score": 59,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 1.94% of mcap; FDV/mcap 1.84x; 7d -1.6%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "peaq-2",
+    "symbol": "PEAQ",
+    "score": 56,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -97% from ATH",
+      "turnover 1.57% of mcap; FDV/mcap 1.68x; 7d -10.2%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.82)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "frax-share",
+    "symbol": "FRAX",
+    "score": 51,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -100% from ATH",
+      "turnover 0.75% of mcap; FDV/mcap 1.24x; 7d +1.2%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "deapcoin",
+    "symbol": "DEP",
+    "score": 49,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "dead-chart risk: -99% from ATH",
+      "turnover 0.67% of mcap; FDV/mcap 1.00x; 7d +4.4%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "credible-finance",
+    "symbol": "CRED",
+    "score": 49,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.135% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.13% of mcap; FDV/mcap 1.00x; 7d -5.9%; ATH -36%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "ozapay",
+    "symbol": "OZA",
+    "score": 48,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.001% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.00% of mcap; FDV/mcap 1.10x; 7d -0.1%; ATH -8%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "BNpRagRShfkNd9hg3QRDWuJADH7j187jViNTnHMvhWL5",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "tree-capital",
+    "symbol": "TREE",
+    "score": 48,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.055% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.05% of mcap; FDV/mcap 1.25x; 7d +4.3%; ATH -61%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "9gaCDFUN1Kvz1YfocbcowtzZq8PCebdfgT5AmJz5yEVY",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.78)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "nyc-token",
+    "symbol": "NYC",
+    "score": 46,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.000% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "missing price/volume data",
+      "turnover 0.00% of mcap; FDV/mcap 3.33x; 7d +4.2%; ATH -38%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "qkacoin",
+    "symbol": "QKA",
+    "score": 46,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.013% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.01% of mcap; FDV/mcap 1.00x; 7d -0.1%; ATH -82%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "infinity-gaming",
+    "symbol": "$INF8",
+    "score": 45,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.044% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.04% of mcap; FDV/mcap 1.25x; 7d -21.1%; ATH -25%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "croatian-ff-fan-token",
+    "symbol": "VATRENI",
+    "score": 45,
+    "grade": "C",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.020% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.02% of mcap; FDV/mcap 1.00x; 7d -5.3%; ATH -70%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "EWhqwYvieNsYCbn5Mb71ZopXYqiMvHmSfV2dUYNpdv2M",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.59)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "prize-protocol",
+    "symbol": "PRIZE",
+    "score": 44,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.270% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.27% of mcap; FDV/mcap 1.62x; 7d -4.5%; ATH -58%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "9DPToU6fkfE49vM7LqjjtK6BFfKKuAVrQDaKAnwXSDy9",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "unitywallet-token",
+    "symbol": "UNT",
+    "score": 44,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.001% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.00% of mcap; FDV/mcap 1.52x; 7d -4.4%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "rekt-4",
+    "symbol": "REKT",
+    "score": 44,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.375% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.38% of mcap; FDV/mcap 1.00x; 7d -7.1%; ATH -96%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "vQoYWru2pbUdcVkUrRH74ktQDJgVjRcDvsoDbUzM5n9",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.28)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "geodnet",
+    "symbol": "GEOD",
+    "score": 43,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.221% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.22% of mcap; FDV/mcap 1.23x; 7d +6.1%; ATH -49%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.40)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "swop-2",
+    "symbol": "SWOP",
+    "score": 43,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.000% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -12.5%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "strikecoin",
+    "symbol": "STRX",
+    "score": 42,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.042% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.04% of mcap; FDV/mcap 1.00x; 7d -10.1%; ATH -95%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "cortex-2",
+    "symbol": "CX",
+    "score": 41,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.000% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "missing price/volume data",
+      "turnover 0.00% of mcap; FDV/mcap 1.08x; 7d -15.2%; ATH -87%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "XsM1FstDXh1pA4uNXzvJdAop9SRJnnRdWt2o8A2mLpN",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.55)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "loaded-lions",
+    "symbol": "LION",
+    "score": 41,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.281% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "dead-chart risk: -98% from ATH",
+      "turnover 0.28% of mcap; FDV/mcap 3.26x; 7d +3.2%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "7kN5FQMD8ja4bzysEgc5FXmryKd6gCgjiWnhksjHCFb3",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "axycoin",
+    "symbol": "AXYC",
+    "score": 40,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.130% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.13% of mcap; FDV/mcap 1.00x; 7d -6.7%; ATH -78%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "bc-token",
+    "symbol": "BC",
+    "score": 40,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.084% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.08% of mcap; FDV/mcap 2.93x; 7d +10.5%; ATH -70%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "swissborg",
+    "symbol": "BORG",
+    "score": 39,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.098% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.10% of mcap; FDV/mcap 1.00x; 7d -2.3%; ATH -93%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z",
+      "mint_source": "DexScreener search candidate; verified by CoinGecko contract lookup",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "mango-markets",
+    "symbol": "MNGO",
+    "score": 37,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.000% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.00% of mcap; FDV/mcap 4.47x; 7d +1.4%; ATH -94%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "MangoCzJ36AjZyKwVj3VnYU4GTonjfVEnJmvvWaxLac",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "olympus",
+    "symbol": "OHM",
+    "score": 36,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.050% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "dead-chart risk: -99% from ATH",
+      "turnover 0.05% of mcap; FDV/mcap 1.33x; 7d +1.6%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "yzy",
+    "symbol": "YZY",
+    "score": 35,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.000% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "turnover 0.00% of mcap; FDV/mcap 3.34x; 7d -0.0%; ATH -90%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "DrZ26cKJDksVRWib3DVVsjo9eeXccc7hKhDJviiYEEZY",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.53)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "gohome",
+    "symbol": "GOHOME",
+    "score": 35,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "dilution overhang: FDV/mcap 19.1x (> 8.0x)",
+      "turnover 0.68% of mcap; FDV/mcap 19.06x; 7d -2.6%; ATH -80%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "2Wu1g2ft7qZHfTpfzP3wLdfPeV1is4EwQ3CXBfRYAciD",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.28)",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "securitize-corp",
+    "symbol": "SECZ",
+    "score": 34,
+    "grade": "D",
+    "decision": "BLOCK",
+    "reasons": [
+      "illiquid: 24h turnover 0.000% of mcap (< 0.5%) \u2014 exit may be impossible",
+      "missing price/volume data",
+      "turnover 0.00% of mcap; FDV/mcap 6.31x; 7d -14.2%; ATH -71%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "long_tail"
+    }
+  },
+  {
+    "coin_id": "anthropic-ondo-tokenized-stock",
+    "symbol": "ANTON",
+    "score": 92,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 13.33% of mcap; FDV/mcap 1.00x; 7d +12.9%; ATH -0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "openai-republic-pre-ipo",
+    "symbol": "PREOPAI",
+    "score": 89,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 4.66% of mcap; FDV/mcap 1.00x; 7d +15.5%; ATH -23%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "paxos-standard",
+    "symbol": "USDP",
+    "score": 88,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 5.44% of mcap; FDV/mcap 1.00x; 7d -0.2%; ATH -16%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.09)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "spacex-backpack-securities",
+    "symbol": "SPCX",
+    "score": 88,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 31.26% of mcap; FDV/mcap 1.00x; 7d +14.2%; ATH -34%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "jupusd",
+    "symbol": "JUPUSD",
+    "score": 87,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 22.54% of mcap; FDV/mcap 1.00x; 7d -0.0%; ATH -2%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "tesla-ondo-tokenized-stock",
+    "symbol": "TSLAON",
+    "score": 87,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 11.49% of mcap; FDV/mcap 1.00x; 7d +0.4%; ATH -26%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "spacex-ondo-tokenized-stock",
+    "symbol": "SPCXON",
+    "score": 87,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 4.31% of mcap; FDV/mcap 1.00x; 7d +14.5%; ATH -39%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "alphabet-class-a-ondo-tokenized-stock",
+    "symbol": "GOOGLON",
+    "score": 85,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 18.68% of mcap; FDV/mcap 1.00x; 7d -7.0%; ATH -34%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "wormhole-bridged-hype",
+    "symbol": "HYPE",
+    "score": 84,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 36.36% of mcap; FDV/mcap 1.00x; 7d +6.8%; ATH -36%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.11)",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "straitsx-xusd",
+    "symbol": "XUSD",
+    "score": 83,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 61.59% of mcap; FDV/mcap 1.00x; 7d -0.0%; ATH -44%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "micron-technology-ondo-tokenized-stock",
+    "symbol": "MUON",
+    "score": 82,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 3.18% of mcap; FDV/mcap 1.00x; 7d +15.5%; ATH -38%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.58)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "okx-wrapped-btc",
+    "symbol": "XBTC",
+    "score": 81,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 6.78% of mcap; FDV/mcap 1.00x; 7d -1.6%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.47)",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "societe-generale-forge-eurcv",
+    "symbol": "EURCV",
+    "score": 80,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 14.60% of mcap; FDV/mcap 1.00x; 7d -1.2%; ATH -12%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "nvidia-ondo-tokenized-stock",
+    "symbol": "NVDAON",
+    "score": 79,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 3.98% of mcap; FDV/mcap 1.00x; 7d -2.9%; ATH -48%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "ishares-silver-trust-ondo-tokenized-stock",
+    "symbol": "SLVON",
+    "score": 79,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 4.22% of mcap; FDV/mcap 1.00x; 7d -6.5%; ATH -65%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "microstrategy-ondo-tokenized-stock",
+    "symbol": "MSTRON",
+    "score": 79,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 6.97% of mcap; FDV/mcap 1.00x; 7d -6.1%; ATH -83%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "spacex-xstocks",
+    "symbol": "SPCXX",
+    "score": 78,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 4.36% of mcap; FDV/mcap 2.92x; 7d +14.2%; ATH -35%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "omnibridge-bridged-zcash-solana",
+    "symbol": "ZEC",
+    "score": 78,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 15.94% of mcap; FDV/mcap 1.00x; 7d -5.0%; ATH -59%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "tesla-xstock",
+    "symbol": "TSLAX",
+    "score": 78,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 8.19% of mcap; FDV/mcap 3.60x; 7d +0.1%; ATH -26%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.15)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "hims-hers-health-ondo-tokenized-stock",
+    "symbol": "HIMSON",
+    "score": 78,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 14.50% of mcap; FDV/mcap 1.00x; 7d -15.8%; ATH -81%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "bybit-staked-sol",
+    "symbol": "BBSOL",
+    "score": 77,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 7.90% of mcap; FDV/mcap 1.00x; 7d -4.5%; ATH -78%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "anthropic-xstock",
+    "symbol": "ANTX",
+    "score": 76,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 13.11% of mcap; FDV/mcap 131.49x; 7d +13.2%; ATH -0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.84)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "re-protocol-reusd",
+    "symbol": "REUSD",
+    "score": 75,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol REUSD carries a fiat/stablecoin marker",
+      "turnover 3.07% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH -0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "2uxaYT1fVrp6Fg2BrxQcyKSW91hefM6dG9krpbeDiirT",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.54)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "agora-dollar",
+    "symbol": "AUSD",
+    "score": 75,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 3.11% of mcap; FDV/mcap 1.00x; 7d -0.0%; ATH -2%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "AUSD1jCcCyPLybk1YnvPWsHQSrZ46dxwoMniN4N2UEB9",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 2.64)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "nvidia-xstock",
+    "symbol": "NVDAX",
+    "score": 75,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 4.74% of mcap; FDV/mcap 1.98x; 7d -2.8%; ATH -48%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.18)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "spdr-s-p-500-etf-ondo-tokenized-etf",
+    "symbol": "SPYON",
+    "score": 75,
+    "grade": "A",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 2.55% of mcap; FDV/mcap 1.00x; 7d -2.2%; ATH -10%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "sp500-xstock",
+    "symbol": "SPYX",
+    "score": 74,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 3.46% of mcap; FDV/mcap 2.58x; 7d -2.5%; ATH -11%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.08)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "invesco-qqq-etf-ondo-tokenized-etf",
+    "symbol": "QQQON",
+    "score": 74,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 2.44% of mcap; FDV/mcap 1.00x; 7d -0.7%; ATH -16%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "xsgd",
+    "symbol": "XSGD",
+    "score": 74,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 2.46% of mcap; FDV/mcap 1.00x; 7d -0.4%; ATH -43%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "alphabet-xstock",
+    "symbol": "GOOGLX",
+    "score": 71,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 3.43% of mcap; FDV/mcap 2.73x; 7d -7.1%; ATH -34%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.16)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "ishares-core-msci-eafe-etf-ondo-tokenized-etf",
+    "symbol": "IEFAON",
+    "score": 69,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 1.48% of mcap; FDV/mcap 1.00x; 7d -3.7%; ATH -13%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "cash-4",
+    "symbol": "CASH",
+    "score": 68,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 1.99% of mcap; FDV/mcap 1.00x; 7d -0.0%; ATH -6%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "tether-gold-tokens",
+    "symbol": "XAUT0",
+    "score": 64,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 1.80% of mcap; FDV/mcap 1.00x; 7d -2.3%; ATH -35%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "circle-xstock",
+    "symbol": "CRCLX",
+    "score": 64,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 3.01% of mcap; FDV/mcap 2.22x; 7d -4.3%; ATH -83%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.27)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "frax-usd",
+    "symbol": "FRXUSD",
+    "score": 64,
+    "grade": "B",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol FRXUSD carries a fiat/stablecoin marker",
+      "turnover 1.37% of mcap; FDV/mcap 1.00x; 7d -0.0%; ATH -8%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "schuman-europ",
+    "symbol": "EUROP",
+    "score": 59,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.77% of mcap; FDV/mcap 1.00x; 7d -1.1%; ATH -10%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.79)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "nasdaq-xstock",
+    "symbol": "QQQX",
+    "score": 56,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 1.53% of mcap; FDV/mcap 2.69x; 7d -0.8%; ATH -68%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.16)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "tbtc",
+    "symbol": "TBTC",
+    "score": 55,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 1.26% of mcap; FDV/mcap 1.00x; 7d -1.9%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "ishares-20-year-treasury-bond-etf-ondo-tokenized-etf",
+    "symbol": "TLTON",
+    "score": 55,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.04% of mcap; FDV/mcap 1.00x; 7d +2.4%; ATH -9%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "microstrategy-xstock",
+    "symbol": "MSTRX",
+    "score": 54,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 1.40% of mcap; FDV/mcap 1.95x; 7d -6.0%; ATH -87%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.15)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "jupiter-lend-usdgo",
+    "symbol": "JLUSDGO",
+    "score": 54,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol JLUSDGO carries a fiat/stablecoin marker",
+      "turnover 0.00% of mcap; FDV/mcap 1.01x; 7d +0.0%; ATH -0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "7bMB32TVrWYSmH95uSPvhBEZBdq3MTPqmVqxkDdyxHPu",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "obligate-trade-finance-yield",
+    "symbol": "OTFY",
+    "score": 54,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.02% of mcap; FDV/mcap 1.00x; 7d +0.0%; ATH -0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "neuberger-securitize-high-income-tokenized-fund",
+    "symbol": "HINC",
+    "score": 54,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -0.3%; ATH -3%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "jupiter-lend-wsol",
+    "symbol": "JLWSOL",
+    "score": 54,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.0%; ATH -2%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "2uQsyo1fXXQkDtcpXnLofWy88PxcvnfH2L8FPSE62FVU",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "jupiter-lend-usdt",
+    "symbol": "JLUSDT",
+    "score": 54,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol JLUSDT carries a fiat/stablecoin marker",
+      "turnover 0.00% of mcap; FDV/mcap 1.01x; 7d +0.0%; ATH -0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Cmn4v2wipYV41dkakDvCgFJpxhtaaKt11NyWV8pjSE8A",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.01)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "onyc",
+    "symbol": "ONYC",
+    "score": 53,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.84% of mcap; FDV/mcap 1.13x; 7d +0.2%; ATH -0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "matrixdock-gold",
+    "symbol": "XAUM",
+    "score": 53,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.77% of mcap; FDV/mcap 1.00x; 7d -2.4%; ATH -34%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "5aLhp9VnUEKcsdtkfsf2DUgpJfomx7GmYVny24dHUZoB",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.04)",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "circle-internet-group-ondo-tokenized-stock",
+    "symbol": "CRCLON",
+    "score": 53,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.98% of mcap; FDV/mcap 1.00x; 7d -3.9%; ATH -72%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "ishares-0-3-month-treasury-bond-etf-ondo-tokenized-etf",
+    "symbol": "SGOVON",
+    "score": 53,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.29% of mcap; FDV/mcap 1.00x; 7d +0.2%; ATH -12%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "cad-digital",
+    "symbol": "CADD",
+    "score": 53,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.04% of mcap; FDV/mcap 1.00x; 7d -1.2%; ATH -19%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "solana-bridged-trx-solana",
+    "symbol": "TRX",
+    "score": 53,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.14% of mcap; FDV/mcap 1.00x; 7d -0.0%; ATH -16%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "GbbesPbaYh5uiAZSYNXTc7w9jty1rpg3P9L4JeN4LkKc",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "ishares-core-us-aggregate-bond-etf-ondo-tokenized-etf",
+    "symbol": "AGGON",
+    "score": 53,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.35% of mcap; FDV/mcap 1.00x; 7d +0.7%; ATH -11%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "strategy-stretch-preferred-ondo-tokenized",
+    "symbol": "STRCON",
+    "score": 52,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.39% of mcap; FDV/mcap 1.00x; 7d +3.4%; ATH -10%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 3.06)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "usdpt-western-union",
+    "symbol": "USDPT",
+    "score": 52,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.01% of mcap; FDV/mcap 1.00x; 7d -0.3%; ATH -31%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "HVWf8JmLoHs99Lw8Psf3fyqAtA4crWxCPkrmSdNjhNH3",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "vaneck-treasury-fund",
+    "symbol": "VBILL",
+    "score": 51,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.0%; ATH 0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "usdu",
+    "symbol": "USDU",
+    "score": 51,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol USDU carries a fiat/stablecoin marker",
+      "turnover 0.12% of mcap; FDV/mcap 1.00x; 7d -0.1%; ATH -3%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "9ckR7pPPvyPadACDTzLwK2ZAEeUJ3qGSnzPs8bVaHrSy",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.89)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "blackrock-daily-reinvestment-stablecoin-reserve-vehicle",
+    "symbol": "BRSRV",
+    "score": 51,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.0%; ATH 0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "jl-jupusd",
+    "symbol": "JLJUPUSD",
+    "score": 51,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol JLJUPUSD carries a fiat/stablecoin marker",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH -18%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "tokenised-gbp",
+    "symbol": "TGBP",
+    "score": 51,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.32% of mcap; FDV/mcap 1.00x; 7d -1.0%; ATH -31%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "ondo-magnificent-7-and-crypto-portfolio",
+    "symbol": "MAG7XON",
+    "score": 51,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.15% of mcap; FDV/mcap 1.00x; 7d -2.6%; ATH -32%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "pvC4ogQRN4QtVwEVEB4gW1WADLCFkcTNuxvYVixondo",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 4.72)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "apollo-diversified-credit-securitize-fund",
+    "symbol": "ACRED",
+    "score": 50,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH -1%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "ondo-high-growth-powered-by-blackrock",
+    "symbol": "BLKGRWON",
+    "score": 50,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.06% of mcap; FDV/mcap 1.00x; 7d -2.2%; ATH -26%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "qr13tSwtPWKTgYQqf6XM8YoT5LrbFgacpVUupfEondo",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 5.02)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "ondo-ai-leaders-portfolio",
+    "symbol": "BRAINON",
+    "score": 50,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.07% of mcap; FDV/mcap 1.00x; 7d -1.4%; ATH -36%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "CPcYDPoNoD42Yqvv2kKfB93RqL73vxnXEoRRgqqondo",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 6.11)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "defi-janus-henderson-anemoy-aaa-clo-fund",
+    "symbol": "DEJAAA",
+    "score": 50,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH -48%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "wrapped-savings-rusd",
+    "symbol": "WSRUSD",
+    "score": 49,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol WSRUSD carries a fiat/stablecoin marker",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH 0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "hastra-auto",
+    "symbol": "AUTO",
+    "score": 49,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.10% of mcap; FDV/mcap 1.00x; 7d +0.2%; ATH -1%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "GNE6oDS6jHrfaV3GQVVCCp37fDnT7PiPuewMKBj2bqNm",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.06)",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "usd-infra",
+    "symbol": "USD.INFRA",
+    "score": 49,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol USD.INFRA carries a fiat/stablecoin marker",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.2%; ATH -4%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "hastra-wrapped-ylds",
+    "symbol": "WYLDS",
+    "score": 47,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +11.0%; ATH -7%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.04)",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "allunity-chf",
+    "symbol": "CHFAU",
+    "score": 47,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -1.4%; ATH -8%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "gate-staked-sol",
+    "symbol": "GTSOL",
+    "score": 47,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.06% of mcap; FDV/mcap 1.00x; 7d -4.7%; ATH -41%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "mexc-staked-sol",
+    "symbol": "MXSOL",
+    "score": 47,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.18% of mcap; FDV/mcap 1.00x; 7d -4.4%; ATH -54%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "nest-blackopal-liquidstone-ii-vault",
+    "symbol": "NOPAL",
+    "score": 46,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.2%; ATH -10%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "ishares-core-s-p-500-etf-ondo-tokenized-etf",
+    "symbol": "IVVON",
+    "score": 46,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -2.3%; ATH -45%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "ousg",
+    "symbol": "OUSG",
+    "score": 45,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH 0%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "apxusd",
+    "symbol": "APXUSD",
+    "score": 45,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol APXUSD carries a fiat/stablecoin marker",
+      "turnover 0.19% of mcap; FDV/mcap 1.00x; 7d +2.8%; ATH -8%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.65)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "usx",
+    "symbol": "USX",
+    "score": 45,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.36% of mcap; FDV/mcap 1.00x; 7d +1.5%; ATH -16%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.01)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "solv-protocol-solvbtc-bbn",
+    "symbol": "XSOLVBTC",
+    "score": 45,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -2.0%; ATH -73%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "hex-trust-wrapped-xrp",
+    "symbol": "WXRP",
+    "score": 45,
+    "grade": "C",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.41% of mcap; FDV/mcap 1.00x; 7d -3.1%; ATH -68%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "usdtb",
+    "symbol": "USDTB",
+    "score": 44,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol USDTB carries a fiat/stablecoin marker",
+      "turnover 0.10% of mcap; FDV/mcap 1.00x; 7d -0.0%; ATH -5%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "universal-btc",
+    "symbol": "UNIBTC",
+    "score": 44,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -1.4%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "payfi-strategy-token-usdc",
+    "symbol": "PSTUSDC",
+    "score": 43,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol PSTUSDC carries a fiat/stablecoin marker",
+      "turnover 0.01% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH -3%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "susdai",
+    "symbol": "SUSDAI",
+    "score": 43,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol SUSDAI carries a fiat/stablecoin marker",
+      "turnover 0.16% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH -5%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.36)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "blazestake-staked-sol",
+    "symbol": "BSOL",
+    "score": 43,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.17% of mcap; FDV/mcap 1.00x; 7d -4.4%; ATH -78%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "helius-staked-sol",
+    "symbol": "HSOL",
+    "score": 43,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -4.5%; ATH -99%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "hastra-prime",
+    "symbol": "PRIME",
+    "score": 42,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (rwa_or_vault): RWA fund / vault or lending receipt, not a native long-tail token",
+      "turnover 0.39% of mcap; FDV/mcap 1.00x; 7d +0.1%; ATH -28%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.41)",
+      "category": "rwa_or_vault"
+    }
+  },
+  {
+    "coin_id": "strategy-pp-variable-xstock",
+    "symbol": "STRCX",
+    "score": 42,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.06% of mcap; FDV/mcap 2.85x; 7d +3.2%; ATH -33%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.30)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "the-vault-staked-sol",
+    "symbol": "VSOL",
+    "score": 42,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -4.4%; ATH -77%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "phantom-staked-sol",
+    "symbol": "PSOL",
+    "score": 41,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.14% of mcap; FDV/mcap 1.00x; 7d -4.4%; ATH -76%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "pSo1f9nQXWgXibFtKf7NWYxb5enAM4qfP6UJSiXRQfL",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "wrappedm-by-m0",
+    "symbol": "WM",
+    "score": 41,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -0.0%; ATH -94%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "brz",
+    "symbol": "BRZ",
+    "score": 41,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): stablecoin/fiat representation, not long-tail risk",
+      "turnover 0.08% of mcap; FDV/mcap 1.00x; 7d -1.7%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "lombard-staked-btc",
+    "symbol": "LBTC",
+    "score": 40,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.50% of mcap; FDV/mcap 1.00x; 7d -1.9%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "gate-wrapped-btc",
+    "symbol": "GTBTC",
+    "score": 40,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.03% of mcap; FDV/mcap 1.00x; 7d -1.7%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "jpool",
+    "symbol": "JSOL",
+    "score": 40,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -5.1%; ATH -88%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "7Q2afV64in6N6SeZsAAB81TJzwDoD6zpqmHkzi9Dcavn",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "wrapped-ethereum-sollet",
+    "symbol": "SOETH",
+    "score": 40,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.02% of mcap; FDV/mcap 1.00x; 7d -8.5%; ATH -97%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "msol",
+    "symbol": "MSOL",
+    "score": 39,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.35% of mcap; FDV/mcap 1.00x; 7d -4.5%; ATH -78%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "apyusd",
+    "symbol": "APYUSD",
+    "score": 39,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (stablecoin): symbol APYUSD carries a fiat/stablecoin marker",
+      "turnover 0.15% of mcap; FDV/mcap 1.00x; 7d +3.7%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Ex8hKasfFCfj3yGuN5TyYRUjHePgVs3uYUJRT8geT7rv",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 1.37)",
+      "category": "stablecoin"
+    }
+  },
+  {
+    "coin_id": "socean-staked-sol",
+    "symbol": "INF",
+    "score": 39,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.10% of mcap; FDV/mcap 1.00x; 7d -4.5%; ATH -89%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "solv-btc",
+    "symbol": "SOLVBTC",
+    "score": 38,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -1.8%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "ignition-fbtc",
+    "symbol": "FBTC",
+    "score": 37,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (wrapped_bridged): wrapped/bridged representation of an asset native elsewhere",
+      "turnover 0.08% of mcap; FDV/mcap 1.00x; 7d -1.5%; ATH -63%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "",
+      "mint_source": "",
+      "category": "wrapped_bridged"
+    }
+  },
+  {
+    "coin_id": "jupiter-staked-sol",
+    "symbol": "JUPSOL",
+    "score": 36,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.14% of mcap; FDV/mcap 1.00x; 7d -4.4%; ATH -77%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "dfdv-staked-sol",
+    "symbol": "DFDVSOL",
+    "score": 35,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -6.0%; ATH -98%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "sctmB7GPi5L2Q5G9tUSzXvhZ4YiDMEGcRov9KfArQpx",
+      "mint_source": "jupiter-verified-list match (symbol+mcap, mcap log10 diff 0.24)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "intel-xstock",
+    "symbol": "INTCX",
+    "score": 35,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.24% of mcap; FDV/mcap 5.47x; 7d -3.2%; ATH -91%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.02)",
+      "category": "tokenized_equity"
+    }
+  },
+  {
+    "coin_id": "binance-staked-sol",
+    "symbol": "BNSOL",
+    "score": 34,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.09% of mcap; FDV/mcap 1.00x; 7d -4.3%; ATH -78%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.00)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "drift-staked-sol",
+    "symbol": "DSOL",
+    "score": 34,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (liquid_staking): liquid-staking receipt, not long-tail risk",
+      "turnover 0.00% of mcap; FDV/mcap 1.00x; 7d -6.0%; ATH -100%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Dso1bDeDjCQxTrWHqUUi63oBvV7Mdm6WaobLbQ7gnPQ",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.48)",
+      "category": "liquid_staking"
+    }
+  },
+  {
+    "coin_id": "sandisk-corporation-xstock",
+    "symbol": "SNDKX",
+    "score": 32,
+    "grade": "D",
+    "decision": "OUT_OF_SCOPE",
+    "reasons": [
+      "out of scope (tokenized_equity): tokenized equity/ETF representation (issuer wrapper), not a native long-tail token",
+      "turnover 0.44% of mcap; FDV/mcap 11.16x; 7d -1.6%; ATH -69%"
+    ],
+    "max_paper_allocation_pct": 0.0,
+    "provenance": {
+      "source": "coingecko-demo-live",
+      "fetched_at": "2026-12-14T20:02:01.637768+00:00",
+      "mint": "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj",
+      "mint_source": "jupiter-verified-list match (exact name, mcap log10 diff 0.14)",
+      "category": "tokenized_equity"
+    }
+  }
+]

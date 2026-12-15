@@ -1,0 +1,209 @@
+{
+  "label": "INDICATION ONLY \u2014 structure, not accusation; not a scam/rug/bandar verdict and not financial advice",
+  "coin_id": "fight-2",
+  "symbol": "FIGHT",
+  "name": "FIGHT",
+  "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+  "solscan": "https://solscan.io/token/8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+  "gate_decision": "ALLOW_PAPER",
+  "temptation_score": 86,
+  "gate_reasons": [
+    "turnover 24.46% of mcap; FDV/mcap 4.88x; 7d +68.9%; ATH -6%"
+  ],
+  "coingecko": {
+    "price_usd": 0.03954387,
+    "market_cap_usd": 81006124,
+    "fdv_usd": 395151827,
+    "volume_24h_usd": 19815323,
+    "change_7d_pct": 68.9441,
+    "ath_change_pct": -6.16006
+  },
+  "fetched_at": "2026-12-14T20:03:19.150373+00:00",
+  "sources": {
+    "rpc_slot": 481535219,
+    "supply": "Solana RPC getTokenSupply"
+  },
+  "authority": {
+    "mint_authority": "8TRG47KgD9KgZaHyKH5CKZRCAhfUAzbqivXV8SZWWhYk",
+    "freeze_authority": null,
+    "decimals": 9,
+    "supply_ui": 8943425026.225195,
+    "is_initialized": true,
+    "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "source": "Solana RPC getAccountInfo jsonParsed (api.mainnet-beta.solana.com)"
+  },
+  "supply": {
+    "amount": "8943425026225194447",
+    "decimals": 9,
+    "uiAmount": 8943425026.225195,
+    "uiAmountString": "8943425026.225194447"
+  },
+  "largest_accounts_rpc": {
+    "error": "HTTP Error 429: Too Many Requests",
+    "note": "public RPC refused/rate-limited getTokenLargestAccounts; concentration below uses a labelled public source"
+  },
+  "holder_concentration": {
+    "accounts_reported": 20,
+    "top1_pct": 26.8,
+    "top5_pct": 72.98,
+    "top10_pct": 83.23,
+    "top20_pct": 94.61,
+    "caveat": "token accounts, not proven distinct owners; pools/vaults/exchange wallets may sit in the top \u2014 indication only",
+    "source": "RugCheck public report topHolders (token accounts)",
+    "total_holders_reported": 26361
+  },
+  "top_holders": [
+    {
+      "owner": "UfxE9XWSVqZsCvQL92GUpAAf2hVSbTtRY9QCnJspJYG",
+      "pct": 26.80362054484974,
+      "ui_amount": 2397161707.742529
+    },
+    {
+      "owner": "EhRymXhn6fVJwvFobPWBLn7uog2XerPrv9J469xWbCxu",
+      "pct": 19.56744753680384,
+      "ui_amount": 1750000000
+    },
+    {
+      "owner": "4PQ77Zj9FNPEkBhRNbqBcxF9G8ryEpTUqghCBD2kEsYu",
+      "pct": 16.772097888689004,
+      "ui_amount": 1500000000
+    },
+    {
+      "owner": "42brAgAVNzMBP7aaktPvAmBSPEkehnFQejiZc53EpJFd",
+      "pct": 5.367069960249853,
+      "ui_amount": 479999878
+    },
+    {
+      "owner": "7MUTKCUHTgC55kBRD3ouyFDVpKR2Gr7hxyAHNErtKg33",
+      "pct": 4.472559436983735,
+      "ui_amount": 400000000
+    },
+    {
+      "owner": "EBGn8hHkdA1Uc3HWCvfNn4DhRbAGdgf1toUVWNboXsTz",
+      "pct": 2.2362797184918675,
+      "ui_amount": 200000000
+    },
+    {
+      "owner": "JCzdp2B8182H234Un32jiCxMcSukyj1cKMKcfZKJBavo",
+      "pct": 2.2362797184918675,
+      "ui_amount": 200000000
+    },
+    {
+      "owner": "938PMLeFL7nVddLMrbf2nwheEVYo9kGGJj7tvzXcY7XT",
+      "pct": 2.2362797184918675,
+      "ui_amount": 200000000
+    },
+    {
+      "owner": "4ZBCw1YvxoBnzdstwsH9ifQp3Vx6XF5DG7RqxMqbcSug",
+      "pct": 1.7719846986506127,
+      "ui_amount": 158476123
+    },
+    {
+      "owner": "Cmb5NMwJTwE1sppw1RYmwPuVAbuP1hNYPzAmVRnfiedR",
+      "pct": 1.7667031100258541,
+      "ui_amount": 158003768.08115107
+    },
+    {
+      "owner": "4388FZ2xuhc6LdLfs8h5M3TQCdfHmQQfqydbKTrG32DN",
+      "pct": 1.6772097986749872,
+      "ui_amount": 150000000.877
+    },
+    {
+      "owner": "2pseEphYqouvuLL1YYdguS2iW6zxfF9E81je1esCn5cy",
+      "pct": 1.6772097888689008,
+      "ui_amount": 150000000
+    },
+    {
+      "owner": "BcfUuUNhzJNeSPSSKoDRvmAm4FrgQG547JC5d3AsLBw7",
+      "pct": 1.677207552589182,
+      "ui_amount": 149999800
+    },
+    {
+      "owner": "5bWBPVcLqntfLAga55j48dxjXUmnVrHgg2TWRy1BapHW",
+      "pct": 1.5824348897936011,
+      "ui_amount": 141523877.95752
+    },
+    {
+      "owner": "6BhBoBB47wSGjK5uzcGWNcTf2oNRPQNuv6GVdkNyj9PB",
+      "pct": 1.182750577209753,
+      "ui_amount": 105778411.12
+    },
+    {
+      "owner": "Vqpr8TFB15LUkkrAqwRit8ZUXuZtJdefjbN5BmGZw52",
+      "pct": 1.1181398592459337,
+      "ui_amount": 100000000
+    },
+    {
+      "owner": "AGVhmrhDi3RKLu9nxnRqp3CUpaG3SVeYXWkWcygHAk8N",
+      "pct": 0.6914267321184788,
+      "ui_amount": 61837231.398295075
+    },
+    {
+      "owner": "GL8T72PKygWaYrLKtSteN9UUvYYnuC8azNDunk4eaqqQ",
+      "pct": 0.6451514920828181,
+      "ui_amount": 57698640
+    },
+    {
+      "owner": "D2CNSZxY9hpKGbUu6ujJkmYC8E32H75hWbnr77Qiyugq",
+      "pct": 0.5683955746409443,
+      "ui_amount": 50834032.07039472
+    },
+    {
+      "owner": "7VoPtPhyQRKBtyZcbZkgWgXfzf9Xog2yjDxsiF7yEcna",
+      "pct": 0.5590699296229669,
+      "ui_amount": 50000000
+    }
+  ],
+  "liquidity": {
+    "total_market_liquidity_usd": 134320.19757021728,
+    "source": "RugCheck public report totalMarketLiquidity"
+  },
+  "creator": "GCQ8wGjU5TYmzC1YJckqgTGQLRjRxktB4rNuemPA9XWh",
+  "creator_balance_raw": 0,
+  "dex_pairs_top": [
+    {
+      "dex": "meteora",
+      "liquidity_usd": 132284.85,
+      "volume_24h_usd": 5966.88,
+      "price_usd": "0.03299"
+    },
+    {
+      "dex": "raydium",
+      "liquidity_usd": 2754.69,
+      "volume_24h_usd": 1078.07,
+      "price_usd": "0.0003213"
+    },
+    {
+      "dex": "raydium",
+      "liquidity_usd": 68.64,
+      "volume_24h_usd": 86.3,
+      "price_usd": "0.00001597"
+    },
+    {
+      "dex": "meteora",
+      "liquidity_usd": 61.73,
+      "volume_24h_usd": 158.77,
+      "price_usd": "0.03910"
+    },
+    {
+      "dex": "orca",
+      "liquidity_usd": 42.41,
+      "volume_24h_usd": 23.92,
+      "price_usd": "0.03936"
+    }
+  ],
+  "dex_pairs_count": 8,
+  "exit": {
+    "liquidity_to_mcap_pct": 0.166,
+    "turnover_24h_pct": 24.46,
+    "caveat": "liquidity is a point-in-time public-source reading; actual exit slippage depends on size and venue"
+  },
+  "jupiter": {
+    "name": "Fight",
+    "symbol": "FIGHT",
+    "mcap_usd": 349797110.05801994,
+    "liquidity_usd": 124984.83456035251,
+    "holder_count": 5303,
+    "mint_authority": "8TRG47KgD9KgZaHyKH5CKZRCAhfUAzbqivXV8SZWWhYk"
+  }
+}

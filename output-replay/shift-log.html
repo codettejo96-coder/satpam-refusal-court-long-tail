@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SATPAM SHIFT LOG — REPLAY/STRESS</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;background:#101418;color:#e8e8e8}
+.banner{background:#7a2d12;border:2px solid #ff8c42;padding:1rem;border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:.85rem}
+th,td{border:1px solid #444;padding:.4rem;text-align:left;vertical-align:top}
+th{background:#1d242c}</style></head><body>
+<h1>SATPAM — SHIFT LOG</h1>
+<div class="banner"><strong>REPLAY/STRESS — not live, not historical.</strong>
+Base numbers are the LIVE run of 2026-12-14T20:02:01.637768+00:00 (218 tokens,
+output-live/report.json). Every transition below was produced by
+deterministic, documented stress perturbations on that base to prove the
+watch state machine moves. No second live run is claimed. Indication
+only — IN_PAPER is a simulated paper state, never a buy signal.</div>
+<p>Every verdict expires. Evict immediately, admit slowly (two consistent
+cycles), BLOCK never jumps straight to IN_PAPER, parole needs structural
+evidence, stale data freezes, expired data closes. Each row is a
+hash-chained akta; tampering breaks the chain
+(verify: <code>python3 scripts/verify_evidence.py</code>).</p>
+<table><thead><tr><th>#</th><th>Replay time (UTC)</th><th>Token</th>
+<th>Event</th><th>State</th><th>Overlay</th><th>Changed fields</th>
+<th>Trigger</th><th>Akta hash</th></tr></thead>
+<tbody><tr><td>1</td><td>2026-12-14T20:32:01.637768+00:00</td><td><strong>FIGHT</strong></td><td>EVICTED</td><td>IN_PAPER → EXIT_CLOSED</td><td>FRESH</td><td>decision: ALLOW_PAPER → BLOCK; score: 86 → 71; turnover_pct_of_mcap: 24.46 → 0.31</td><td>hard rule fired on fresh data: paper permission revoked in the same cycle (indication only, structure not accusation)</td><td><code>7838e5ac6d9f…</code></td></tr><tr><td>2</td><td>2026-12-14T20:32:01.637768+00:00</td><td><strong>PUMPCADE</strong></td><td>FROZEN</td><td>IN_PAPER → IN_PAPER</td><td>STALE</td><td>—</td><td>data stale (&gt; 900s): admission progress frozen until fresh data</td><td><code>e1448b5d1b31…</code></td></tr><tr><td>3</td><td>2026-12-14T20:32:01.637768+00:00</td><td><strong>KMNO</strong></td><td>PROBATION</td><td>WAIT_OUTSIDE → PROBATION</td><td>FRESH</td><td>decision: WATCH → ALLOW_PAPER; score: 57 → 68; turnover_pct_of_mcap: 1.84 → 6.2</td><td>consistent ALLOW cycle 1/2 at score &gt;= 65: PROBATION</td><td><code>59c1fd49feb9…</code></td></tr><tr><td>4</td><td>2026-12-14T20:32:01.637768+00:00</td><td><strong>WOO</strong></td><td>PAROLE_DENIED</td><td>REFUSED → REFUSED</td><td>FRESH</td><td>change_7d_pct: 47.8 → 61.2; score: 89 → 93</td><td>score rose 89 -&gt; 93 but a hard rule still fires and no structural evidence was presented: parole denied, still REFUSED</td><td><code>0dac53ccf0ac…</code></td></tr><tr><td>5</td><td>2026-12-14T21:02:01.637768+00:00</td><td><strong>FIGHT</strong></td><td>REENTRY_DENIED_COOLDOWN</td><td>EXIT_CLOSED → EXIT_CLOSED</td><td>FRESH</td><td>decision: BLOCK → ALLOW_PAPER; score: 71 → 88; turnover_pct_of_mcap: 0.31 → 26.1</td><td>re-entry inside post-eviction cooldown (anti-flap): a single good snapshot does not undo an eviction</td><td><code>00cc4962dc3c…</code></td></tr><tr><td>6</td><td>2026-12-14T21:02:01.637768+00:00</td><td><strong>PUMPCADE</strong></td><td>VERDICT_EXPIRED</td><td>IN_PAPER → EXIT_CLOSED</td><td>EXPIRED</td><td>—</td><td>data older than verdict TTL (2700s): paper permission expired, position closed until re-trial on fresh data</td><td><code>6e010d0ef7b9…</code></td></tr><tr><td>7</td><td>2026-12-14T21:02:01.637768+00:00</td><td><strong>KMNO</strong></td><td>ADMITTED</td><td>PROBATION → IN_PAPER</td><td>FRESH</td><td>score: 68 → 69</td><td>2 consecutive consistent fresh ALLOW cycles: admitted to paper (simulated only, not a buy signal)</td><td><code>ade53e4e328a…</code></td></tr></tbody></table>
+<p>Data provided by CoinGecko (live base run). SATPAM — score 89, still
+not getting in. Every verdict expires.</p>
+</body></html>
